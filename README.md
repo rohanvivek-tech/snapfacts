@@ -30,7 +30,7 @@ and pushes the video. Scheduling uses cron on Mac/Linux and Task Scheduler on Wi
 ## Daily posting on GitHub (no laptop needed)
 
 `.github/workflows/daily-reel.yml` runs `autopilot.py` every day at 18:30 IST for 30 days
-(16 Dec 2026 to 14 Jan 2027). Add these repo secrets (Settings > Secrets and variables > Actions):
+(17 Dec 2026 to 15 Jan 2027; the first Reel was posted by hand on 16 Dec). Add these repo secrets (Settings > Secrets and variables > Actions):
 
 - `CLAUDE_CODE_OAUTH_TOKEN`: from `claude setup-token` (uses your Claude plan to write scripts)
 - `IG_USER_ID`, `IG_ACCESS_TOKEN`: Instagram Graph API (Business/Creator account linked to a Facebook Page)
