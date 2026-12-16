@@ -45,7 +45,8 @@ def ease(p):
 
 
 # ============ 1. script ============
-PROMPT = """Write a 45 to 60 second Instagram Reel script for "Snap Facts", an unofficial Marvel fan facts page.
+PROMPT = """Write a 45 to 60 second Instagram Reel script for @marvel_verse_shots, an unofficial Marvel fan facts page.
+The caption must end with "Follow @marvel_verse_shots for a new Marvel story every day."
 Topic: {topic}
 Search the web and verify every fact, number and date. Hook in the first line (under 10 words).
 One idea, told as a story with a payoff. End with a question and "follow for more".
@@ -388,7 +389,7 @@ class Reel:
         self.clouds = [(rnd.uniform(0, W), rnd.uniform(380, 900), rnd.uniform(15, 40), rnd.uniform(0.7, 1.3))
                        for _ in range(5)]
         self.eras = [str(e) for e in data.get("eras", [])][:7]
-        self.badge = pill("SNAP FACTS · FAN-MADE", bg=(20, 16, 30), size=30)
+        self.badge = pill("@marvel_verse_shots · FAN-MADE", bg=(20, 16, 30), size=30)
         self.era_labels = [text_layer(e, 30, name="Poppins-Bold.ttf", stroke=4, lh=1.2) for e in self.eras]
         self.cache, self.hits = {}, []
         for s in self.shots:

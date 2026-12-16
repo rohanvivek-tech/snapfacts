@@ -14,7 +14,7 @@ sys.path.insert(0, str(ROOT))
 import make  # noqa: E402
 
 GRAPH = "https://graph.facebook.com/v21.0"
-IDEA_PROMPT = """You run "Snap Facts", an unofficial Instagram page of true Marvel behind-the-scenes stories (one per 60s Reel).
+IDEA_PROMPT = """You run @marvel_verse_shots, an unofficial Instagram page of true Marvel behind-the-scenes stories (one per 60s Reel).
 Suggest {n} NEW topics: surprising, verifiable, story-shaped (a hook, a turn, a payoff). Mix eras: comics history, casting,
 box office, deals, near-misses, and what leads into Avengers: Doomsday and Secret Wars.
 Already done, do not repeat: {done}
