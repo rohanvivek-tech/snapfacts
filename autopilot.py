@@ -74,13 +74,15 @@ def api(path, params, method="POST"):
 
 def post_reel(name, caption):
     token, user = os.environ.get("IG_ACCESS_TOKEN"), os.environ.get("IG_USER_ID")
-    base = os.environ.get("VIDEO_BASE_URL") or (
-        f"https://raw.githubusercontent.com/{os.environ['GITHUB_REPO']}/main/output" if os.environ.get("GITHUB_REPO") else None)
+    base = os.environ.get("VIDEO_BASE_URL")
+    if not base and os.environ.get("GITHUB_REPO"):  # jsDelivr serves the committed file as video/mp4
+        sha = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT, capture_output=True, text=True).stdout.strip()
+        base = f"https://cdn.jsdelivr.net/gh/{os.environ['GITHUB_REPO']}@{sha}/output"
     if not (token and user and base):
         log("Instagram keys missing in .env: video made, post it by hand")
         return None
     url = f"{base}/{name}.mp4"
-    time.sleep(20)  # let GitHub serve the freshly pushed file
+    time.sleep(30)  # let the CDN pick up the freshly pushed file
     box = api(f"{user}/media", {"media_type": "REELS", "video_url": url, "caption": caption,
                                 "share_to_feed": "true", "access_token": token})["id"]
     for _ in range(60):  # Instagram downloads and processes the video

@@ -1,0 +1,59 @@
+name: Daily Reel
+
+# Every day at 18:17 IST (12:47 UTC), so the Reel is live around 18:30 IST.
+# Runs for 30 days: 16 Dec 2026 to 14 Jan 2027 (see the date check below).
+on:
+  schedule:
+    - cron: "47 12 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency: daily-reel
+
+jobs:
+  reel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: Stop after 30 days
+        id: window
+        run: |
+          if [ "$(TZ=Asia/Kolkata date +%F)" \> "2027-01-14" ] && [ "${{ github.event_name }}" = "schedule" ]; then
+            echo "30-day run finished"; echo "go=no" >> "$GITHUB_OUTPUT"
+          else
+            echo "go=yes" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/checkout@v4
+        if: steps.window.outputs.go == 'yes'
+      - uses: actions/setup-python@v5
+        if: steps.window.outputs.go == 'yes'
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        if: steps.window.outputs.go == 'yes'
+        with:
+          node-version: "22"
+      - name: Install
+        if: steps.window.outputs.go == 'yes'
+        run: |
+          pip install -r requirements.txt
+          npm install -g @anthropic-ai/claude-code
+          git config user.name "snapfacts-bot"
+          git config user.email "snapfacts-bot@users.noreply.github.com"
+      - name: Make, commit and post today's Reel
+        if: steps.window.outputs.go == 'yes'
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          GITHUB_REPO: ${{ github.repository }}
+        run: python autopilot.py
+      - name: Keep the log
+        if: always() && steps.window.outputs.go == 'yes'
+        uses: actions/upload-artifact@v4
+        with:
+          name: autopilot-log
+          path: autopilot.log
+          if-no-files-found: ignore

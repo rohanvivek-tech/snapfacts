@@ -25,6 +25,16 @@ and `posted.json`. To post automatically, copy `.env.example` to `.env` and fill
 values (needs an Instagram Business/Creator account linked to a Facebook Page). Without them it still makes
 and pushes the video. Scheduling uses cron on Mac/Linux and Task Scheduler on Windows.
 
+## Daily posting on GitHub (no laptop needed)
+
+`.github/workflows/daily-reel.yml` runs `autopilot.py` every day at 18:30 IST for 30 days
+(16 Dec 2026 to 14 Jan 2027). Add these repo secrets (Settings > Secrets and variables > Actions):
+
+- `CLAUDE_CODE_OAUTH_TOKEN`: from `claude setup-token` (uses your Claude plan to write scripts)
+- `IG_USER_ID`, `IG_ACCESS_TOKEN`: Instagram Graph API (Business/Creator account linked to a Facebook Page)
+
+Run it once by hand from the Actions tab (Daily Reel > Run workflow) to test.
+
 ## Pipeline
 
 1. **Script:** `claude -p` (with web search) writes scenes as JSON into `scripts/`. Check the facts before posting.

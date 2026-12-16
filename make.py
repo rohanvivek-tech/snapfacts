@@ -54,13 +54,15 @@ Reply with ONLY JSON in this exact shape (kinds: title, counter, list, bars; glo
 {{"topic": "...", "caption": "post caption + hashtags",
  "shots": [
   {{"kind": "title", "glow": 0, "tag": "TRUE STORY", "states": [{{"text": "BIG\\nWORDS"}}, {{"text": "SECOND\\nREVEAL", "at": "spokenword"}}],
-   "sub": {{"text": "small line", "at": "spokenword"}}, "year": "1996", "stamp": {{"text": "BANKRUPT", "at": "spokenword"}},
+   "sub": {{"text": "small line", "at": "spokenword"}}, "stamp": {{"text": "BANKRUPT", "at": "spokenword"}},
    "lines": ["spoken sentence one.", "spoken sentence two."]}},
   {{"kind": "counter", "glow": 3, "tag": "LABEL", "prefix": "$", "value": 525000000, "at": "spokenword", "sub": "what it means", "lines": ["..."]}},
   {{"kind": "list", "glow": 1, "header": "HEADER", "items": [{{"name": "NAME", "sub": "detail", "at": "spokenword"}}], "lines": ["..."]}},
   {{"kind": "bars", "glow": 3, "header": "HEADER", "items": [{{"label": "LABEL", "value": 1.5, "display": "$1.5B", "at": "spokenword"}}], "lines": ["..."]}}
  ]}}
-"year", "sub" and "stamp" are optional. Every "at" must be a word from that shot's lines. 8 to 12 shots."""
+Also add at the top level "eras": 3 to 7 years in story order (shown on a timeline), and on every shot
+"era": the index of its year in "eras", and "heroes": "team" or "solo" on title and counter shots (cartoon mascots, not on list or bars).
+"sub" and "stamp" are optional. Every "at" must be a word from that shot's lines. 8 to 12 shots, 45 to 60 seconds spoken."""
 
 
 def get_script(topic):
@@ -385,7 +387,7 @@ class Reel:
         self.big = cv2.resize(self.chibis[0], None, fx=1.5, fy=1.5, interpolation=cv2.INTER_AREA)
         self.clouds = [(rnd.uniform(0, W), rnd.uniform(380, 900), rnd.uniform(15, 40), rnd.uniform(0.7, 1.3))
                        for _ in range(5)]
-        self.eras = ["1996", "2005", "2008", "2009", "2012", "2019", "2026"]
+        self.eras = [str(e) for e in data.get("eras", [])][:7]
         self.badge = pill("SNAP FACTS · FAN-MADE", bg=(20, 16, 30), size=30)
         self.era_labels = [text_layer(e, 30, name="Poppins-Bold.ttf", stroke=4, lh=1.2) for e in self.eras]
         self.cache, self.hits = {}, []
@@ -526,6 +528,8 @@ class Reel:
 
     def tracker(self, f, s, t):
         over(f, self.badge, W / 2, 95)
+        if len(self.eras) < 2:
+            return
         x0, x1, y = 110, 970, 300
         xs = [x0 + (x1 - x0) * k / (len(self.eras) - 1) for k in range(len(self.eras))]
         i = self.shots.index(s)
