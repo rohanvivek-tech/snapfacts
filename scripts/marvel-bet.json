@@ -1,0 +1,228 @@
+{
+  "topic": "marvel bet",
+  "caption": "Marvel once bet its own heroes on a loan, and it changed movies forever. Avengers: Doomsday hits cinemas 18 December. Are you watching it? Tell me below.\n\nUnofficial fan page. Not affiliated with Marvel or Disney.\n#marvel #avengers #avengersdoomsday #mcu #ironman #marvelfacts #reels",
+  "shots": [
+    {
+      "kind": "title",
+      "glow": 0,
+      "tag": "TRUE STORY",
+      "states": [
+        {
+          "text": "MARVEL\nBET ITS\nHEROES"
+        }
+      ],
+      "lines": [
+        "Marvel once bet Captain America on a loan."
+      ],
+      "heroes": "team",
+      "era": 0
+    },
+    {
+      "kind": "title",
+      "glow": 0,
+      "tag": "1996",
+      "states": [
+        {
+          "text": "MARVEL WAS\nIN TROUBLE"
+        }
+      ],
+      "stamp": {
+        "text": "BANKRUPT",
+        "at": "bankruptcy"
+      },
+      "lines": [
+        "Back in 1996, Marvel was in so much trouble that it filed for bankruptcy."
+      ],
+      "heroes": "solo",
+      "era": 0
+    },
+    {
+      "kind": "list",
+      "glow": 2,
+      "header": "FILM RIGHTS\nGONE",
+      "items": [
+        {
+          "name": "SPIDER-MAN",
+          "sub": "went to Sony",
+          "at": "heroes"
+        },
+        {
+          "name": "X-MEN",
+          "sub": "went to Fox",
+          "at": "Spider-Man"
+        }
+      ],
+      "lines": [
+        "And other studios ended up with the film rights to big heroes like Spider-Man and the X-Men."
+      ],
+      "era": 0
+    },
+    {
+      "kind": "title",
+      "glow": 3,
+      "tag": "2005",
+      "states": [
+        {
+          "text": "THEN\nIN 2005"
+        },
+        {
+          "text": "A HUGE\nRISK",
+          "at": "Marvel"
+        }
+      ],
+      "lines": [
+        "Then, in 2005,",
+        "Marvel took a huge risk."
+      ],
+      "heroes": "team",
+      "era": 1
+    },
+    {
+      "kind": "counter",
+      "glow": 3,
+      "tag": "THE LOAN",
+      "prefix": "$",
+      "value": 525000000,
+      "at": "borrowed",
+      "sub": "to make its own movies",
+      "lines": [
+        "It borrowed five hundred and twenty-five million dollars to make its own movies."
+      ],
+      "era": 1
+    },
+    {
+      "kind": "list",
+      "glow": 0,
+      "header": "THE\nGUARANTEE?",
+      "items": [
+        {
+          "name": "CAPTAIN AMERICA",
+          "sub": "since 1941",
+          "at": "Captain"
+        },
+        {
+          "name": "BLACK PANTHER",
+          "sub": "since 1966",
+          "at": "Black"
+        },
+        {
+          "name": "DOCTOR STRANGE",
+          "sub": "since 1963",
+          "at": "Doctor"
+        }
+      ],
+      "stamp": {
+        "text": "AT RISK",
+        "at": "failed"
+      },
+      "lines": [
+        "The guarantee?",
+        "The rights to characters like Captain America, Black Panther and Doctor Strange.",
+        "If the plan failed,",
+        "Marvel could lose them."
+      ],
+      "era": 1
+    },
+    {
+      "kind": "title",
+      "glow": 1,
+      "tag": "THE FIRST BIG BET",
+      "states": [
+        {
+          "text": "A HERO\nFEW KNEW"
+        },
+        {
+          "text": "IRON\nMAN",
+          "at": "Iron"
+        }
+      ],
+      "sub": {
+        "text": "2008 \u00b7 a massive hit",
+        "at": "released"
+      },
+      "lines": [
+        "One of its first big bets was a hero many people barely knew:",
+        "Iron Man.",
+        "Starring Robert Downey Junior, it released in 2008 and became a massive hit."
+      ],
+      "heroes": "solo",
+      "era": 2
+    },
+    {
+      "kind": "counter",
+      "glow": 2,
+      "tag": "2009",
+      "prefix": "$",
+      "value": 4000000000,
+      "at": "Disney",
+      "sub": "Disney agrees to buy Marvel",
+      "lines": [
+        "A year later, Disney agreed to buy Marvel for about four billion dollars."
+      ],
+      "era": 3
+    },
+    {
+      "kind": "bars",
+      "glow": 3,
+      "header": "BOX OFFICE",
+      "items": [
+        {
+          "label": "THE AVENGERS \u00b7 2012",
+          "value": 1.52,
+          "display": "$1.5B",
+          "at": "Avengers"
+        },
+        {
+          "label": "ENDGAME \u00b7 2019",
+          "value": 2.8,
+          "display": "$2.8B",
+          "at": "2019"
+        }
+      ],
+      "lines": [
+        "In 2012, The Avengers crossed one and a half billion dollars worldwide.",
+        "In 2019,",
+        "Endgame earned nearly two point eight billion."
+      ],
+      "era": 5
+    },
+    {
+      "kind": "title",
+      "glow": 0,
+      "tag": "THIS FRIDAY",
+      "states": [
+        {
+          "text": "DOOMSDAY\nDEC 18"
+        }
+      ],
+      "sub": {
+        "text": "Avengers: Doomsday, in cinemas"
+      },
+      "lines": [
+        "Now, Avengers: Doomsday arrives on December eighteenth."
+      ],
+      "heroes": "team",
+      "era": 6
+    },
+    {
+      "kind": "title",
+      "glow": 2,
+      "tag": "YOUR TURN",
+      "states": [
+        {
+          "text": "ARE YOU\nWATCHING?"
+        },
+        {
+          "text": "COMMENT\n& FOLLOW",
+          "at": "Comment"
+        }
+      ],
+      "lines": [
+        "Are you watching it?",
+        "Comment below, and follow for more."
+      ],
+      "heroes": "team",
+      "era": 6
+    }
+  ]
+}
