@@ -1,0 +1,100 @@
+{
+  "topic": "groot in many languages",
+  "eras": [
+    "2014"
+  ],
+  "caption": "Three words, many languages, one actor.\n\nFollow @marvel_verse_shots for a new Marvel story every day.\nUnofficial fan page. Not affiliated with Marvel or Disney.\n#marvel #mcu #avengers #marvelfacts #marvelstudios #reels",
+  "shots": [
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "TRUE STORY",
+      "states": [
+        {
+          "text": "I AM\nGROOT"
+        }
+      ],
+      "lines": [
+        "Groot only says three words."
+      ],
+      "heroes": "team",
+      "glow": 0
+    },
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "2014",
+      "states": [
+        {
+          "text": "VIN DIESEL\nVOICE"
+        }
+      ],
+      "lines": [
+        "Vin Diesel voiced him in Guardians of the Galaxy."
+      ],
+      "heroes": "solo",
+      "glow": 1
+    },
+    {
+      "kind": "list",
+      "era": 0,
+      "header": "HE ALSO\nRECORDED",
+      "items": [
+        {
+          "name": "FRENCH",
+          "sub": "Je suis Groot",
+          "at": "French"
+        },
+        {
+          "name": "SPANISH",
+          "sub": "Yo soy Groot",
+          "at": "Spanish"
+        },
+        {
+          "name": "RUSSIAN",
+          "sub": "and more",
+          "at": "Russian"
+        }
+      ],
+      "lines": [
+        "He also recorded the line in other languages, like French, Spanish, and Russian."
+      ],
+      "glow": 2
+    },
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "DEDICATION",
+      "states": [
+        {
+          "text": "SAME LINE,\nNEW MEANING"
+        }
+      ],
+      "lines": [
+        "Each time, the same words meant something different."
+      ],
+      "heroes": "team",
+      "glow": 3
+    },
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "YOUR TURN",
+      "states": [
+        {
+          "text": "SAY IT IN\nYOURS"
+        },
+        {
+          "text": "COMMENT\n& FOLLOW",
+          "at": "Comment"
+        }
+      ],
+      "lines": [
+        "How would you say it in your language?",
+        "Comment below, and follow for more."
+      ],
+      "heroes": "team",
+      "glow": 0
+    }
+  ]
+}

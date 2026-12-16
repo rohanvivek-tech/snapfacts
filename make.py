@@ -437,7 +437,7 @@ class Reel:
             for i, it in enumerate(s["items"]):
                 s["L"][f"item{i}"] = card(it["name"], it["sub"])
         elif k == "bars":
-            s["L"]["header"] = text_layer(s["header"], 150, fill=WHITE, last=GOLD)
+            s["L"]["header"] = text_layer(s["header"], 110, fill=WHITE, last=GOLD)
             s["items_t"] = [self.at(s, it["at"], 0.15) for it in s["items"]]
             for i, it in enumerate(s["items"]):
                 s["L"][f"label{i}"] = text_layer(it["label"], 46, name="Poppins-Bold.ttf", stroke=4, lh=1.3)
@@ -502,7 +502,7 @@ class Reel:
             bottom = None
         elif k == "bars":
             sc, dx, dy, a = self.hero_motion(t, s["start"])
-            over(f, L["header"], W / 2 + dx, 560 + dy, sc, a)
+            over(f, L["header"], W / 2 + dx, 530 + dy, sc, a)
             top = max(it["value"] for it in s["items"])
             for i, (it, t0) in enumerate(zip(s["items"], s["items_t"])):
                 if t < t0:
@@ -515,8 +515,9 @@ class Reel:
                 cv2.rectangle(f, (90, y + 50), (max(91, x1), y + 70), (255, 236, 160), -1, cv2.LINE_AA)
                 if p > 0.6:
                     val = L[f"value{i}"]
-                    over(f, val, min(W - val.shape[1] / 2 + 60, x1 - val.shape[1] / 2 + 60), y + 100,
-                         1, (p - 0.6) / 0.4)
+                    vw = val.shape[1] - 120
+                    cx = x1 - vw / 2 if x1 - vw > 120 else x1 + vw / 2 + 20
+                    over(f, val, min(W - vw / 2 - 20, cx), y + 100, 1, (p - 0.6) / 0.4)
             bottom = None
         if "sub" in L and t >= s["sub_t"] and bottom:
             p = ease((t - s["sub_t"]) / 0.4)

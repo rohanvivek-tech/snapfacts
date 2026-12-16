@@ -1,0 +1,112 @@
+{
+  "topic": "the fantastic four started it all",
+  "eras": [
+    "1961",
+    "2025",
+    "2026"
+  ],
+  "caption": "The comic that kicked off the Marvel Age.\n\nFollow @marvel_verse_shots for a new Marvel story every day.\nUnofficial fan page. Not affiliated with Marvel or Disney.\n#marvel #mcu #avengers #marvelfacts #marvelstudios #reels",
+  "shots": [
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "TRUE STORY",
+      "states": [
+        {
+          "text": "THE FAMILY\nTHAT STARTED IT"
+        }
+      ],
+      "lines": [
+        "Before the Avengers, one family started the Marvel Age."
+      ],
+      "heroes": "team",
+      "glow": 0
+    },
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "1961",
+      "states": [
+        {
+          "text": "FANTASTIC\nFOUR #1"
+        }
+      ],
+      "lines": [
+        "Fantastic Four issue one came out in 1961."
+      ],
+      "heroes": "solo",
+      "glow": 1
+    },
+    {
+      "kind": "list",
+      "era": 0,
+      "header": "MADE BY",
+      "items": [
+        {
+          "name": "STAN LEE",
+          "sub": "writer",
+          "at": "Stan"
+        },
+        {
+          "name": "JACK KIRBY",
+          "sub": "artist",
+          "at": "Jack"
+        }
+      ],
+      "lines": [
+        "Stan Lee and Jack Kirby made heroes who argued like a real family."
+      ],
+      "glow": 2
+    },
+    {
+      "kind": "title",
+      "era": 1,
+      "tag": "2025",
+      "states": [
+        {
+          "text": "FIRST\nSTEPS"
+        }
+      ],
+      "lines": [
+        "In 2025, they finally arrived in the MCU in First Steps."
+      ],
+      "heroes": "team",
+      "glow": 3
+    },
+    {
+      "kind": "title",
+      "era": 2,
+      "tag": "NEXT",
+      "states": [
+        {
+          "text": "INTO\nDOOMSDAY"
+        }
+      ],
+      "lines": [
+        "And now they are part of Avengers: Doomsday."
+      ],
+      "heroes": "team",
+      "glow": 0
+    },
+    {
+      "kind": "title",
+      "era": 2,
+      "tag": "YOUR TURN",
+      "states": [
+        {
+          "text": "FAVE\nMEMBER?"
+        },
+        {
+          "text": "COMMENT\n& FOLLOW",
+          "at": "Comment"
+        }
+      ],
+      "lines": [
+        "Who is your favourite of the four?",
+        "Comment below, and follow for more."
+      ],
+      "heroes": "team",
+      "glow": 1
+    }
+  ]
+}

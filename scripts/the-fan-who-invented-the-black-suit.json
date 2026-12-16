@@ -1,0 +1,109 @@
+{
+  "topic": "the fan who invented the black suit",
+  "eras": [
+    "1982",
+    "1984"
+  ],
+  "caption": "A fan sold Marvel one of Spider-Man's biggest ideas.\n\nFollow @marvel_verse_shots for a new Marvel story every day.\nUnofficial fan page. Not affiliated with Marvel or Disney.\n#marvel #mcu #avengers #marvelfacts #marvelstudios #reels",
+  "shots": [
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "TRUE STORY",
+      "states": [
+        {
+          "text": "A FAN'S\nIDEA"
+        }
+      ],
+      "lines": [
+        "Spider-Man's black suit came from a fan."
+      ],
+      "heroes": "team",
+      "glow": 0
+    },
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "1982",
+      "states": [
+        {
+          "text": "THE\nCONTEST"
+        }
+      ],
+      "lines": [
+        "In 1982, a fan named Randy Schueller sent Marvel the idea."
+      ],
+      "heroes": "solo",
+      "glow": 1
+    },
+    {
+      "kind": "counter",
+      "era": 0,
+      "tag": "THE PRICE",
+      "prefix": "$",
+      "suffix": "",
+      "value": 220,
+      "at": "bought",
+      "sub": "paid for the idea",
+      "lines": [
+        "Marvel bought it for just two hundred and twenty dollars."
+      ],
+      "heroes": "team",
+      "glow": 2
+    },
+    {
+      "kind": "title",
+      "era": 1,
+      "tag": "1984",
+      "states": [
+        {
+          "text": "THE BLACK\nSUIT"
+        }
+      ],
+      "lines": [
+        "The black suit debuted in 1984."
+      ],
+      "heroes": "solo",
+      "glow": 3
+    },
+    {
+      "kind": "title",
+      "era": 1,
+      "tag": "LATER",
+      "states": [
+        {
+          "text": "IT BECAME\nVENOM"
+        }
+      ],
+      "lines": [
+        "That idea later led to Venom."
+      ],
+      "stamp": {
+        "text": "VENOM",
+        "at": "Venom"
+      },
+      "heroes": "team",
+      "glow": 0
+    },
+    {
+      "kind": "title",
+      "era": 1,
+      "tag": "YOUR TURN",
+      "states": [
+        {
+          "text": "FAIR\nPRICE?"
+        },
+        {
+          "text": "COMMENT\n& FOLLOW",
+          "at": "Comment"
+        }
+      ],
+      "lines": [
+        "Was two hundred and twenty dollars fair?",
+        "Comment below, and follow for more."
+      ],
+      "heroes": "team",
+      "glow": 1
+    }
+  ]
+}

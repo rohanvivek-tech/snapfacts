@@ -1,0 +1,112 @@
+{
+  "topic": "captain america punched hitler",
+  "eras": [
+    "1940",
+    "1941",
+    "2011"
+  ],
+  "caption": "Captain America was fighting before America joined the war.\n\nFollow @marvel_verse_shots for a new Marvel story every day.\nUnofficial fan page. Not affiliated with Marvel or Disney.\n#marvel #mcu #avengers #marvelfacts #marvelstudios #reels",
+  "shots": [
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "TRUE STORY",
+      "states": [
+        {
+          "text": "HE PUNCHED\nA DICTATOR"
+        }
+      ],
+      "lines": [
+        "Captain America's first cover showed him punching Hitler."
+      ],
+      "heroes": "team",
+      "glow": 0
+    },
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "LATE 1940",
+      "states": [
+        {
+          "text": "BEFORE\nTHE WAR"
+        }
+      ],
+      "lines": [
+        "It hit stands in late 1940, a year before America entered World War Two."
+      ],
+      "heroes": "solo",
+      "glow": 1
+    },
+    {
+      "kind": "list",
+      "era": 1,
+      "header": "THE\nCREATORS",
+      "items": [
+        {
+          "name": "JOE SIMON",
+          "sub": "writer",
+          "at": "Joe"
+        },
+        {
+          "name": "JACK KIRBY",
+          "sub": "artist",
+          "at": "Jack"
+        }
+      ],
+      "lines": [
+        "He was created by Joe Simon and Jack Kirby."
+      ],
+      "glow": 2
+    },
+    {
+      "kind": "counter",
+      "era": 1,
+      "tag": "ISSUE #1",
+      "prefix": "~",
+      "suffix": "",
+      "value": 1000000,
+      "at": "million",
+      "sub": "copies, by most accounts",
+      "lines": [
+        "That first issue sold close to a million copies."
+      ],
+      "heroes": "team",
+      "glow": 3
+    },
+    {
+      "kind": "title",
+      "era": 2,
+      "tag": "2011",
+      "states": [
+        {
+          "text": "THE FIRST\nAVENGER"
+        }
+      ],
+      "lines": [
+        "Seventy years later, he led the MCU in The First Avenger."
+      ],
+      "heroes": "solo",
+      "glow": 0
+    },
+    {
+      "kind": "title",
+      "era": 2,
+      "tag": "YOUR TURN",
+      "states": [
+        {
+          "text": "CAP OR\nIRON MAN?"
+        },
+        {
+          "text": "COMMENT\n& FOLLOW",
+          "at": "Comment"
+        }
+      ],
+      "lines": [
+        "Team Cap or Team Iron Man?",
+        "Comment below, and follow for more."
+      ],
+      "heroes": "team",
+      "glow": 1
+    }
+  ]
+}

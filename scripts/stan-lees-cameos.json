@@ -1,0 +1,90 @@
+{
+  "topic": "stan lees cameos",
+  "eras": [
+    "1989",
+    "2018",
+    "2019"
+  ],
+  "caption": "Stan Lee turned up in nearly every Marvel film.\n\nFollow @marvel_verse_shots for a new Marvel story every day.\nUnofficial fan page. Not affiliated with Marvel or Disney.\n#marvel #mcu #avengers #marvelfacts #marvelstudios #reels",
+  "shots": [
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "TRUE STORY",
+      "states": [
+        {
+          "text": "SPOT\nSTAN"
+        }
+      ],
+      "lines": [
+        "Stan Lee popped up in almost every Marvel movie."
+      ],
+      "heroes": "team",
+      "glow": 0
+    },
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "HIS GAME",
+      "states": [
+        {
+          "text": "A TINY\nCAMEO"
+        }
+      ],
+      "lines": [
+        "A mailman, a bus driver, a barber, he played them all."
+      ],
+      "heroes": "solo",
+      "glow": 1
+    },
+    {
+      "kind": "title",
+      "era": 1,
+      "tag": "2018",
+      "states": [
+        {
+          "text": "GOODBYE\nSTAN"
+        }
+      ],
+      "lines": [
+        "Stan Lee died in November 2018, aged ninety-five."
+      ],
+      "glow": 2
+    },
+    {
+      "kind": "title",
+      "era": 2,
+      "tag": "2019",
+      "states": [
+        {
+          "text": "HIS LAST\nCAMEO"
+        }
+      ],
+      "lines": [
+        "His final live cameo came in Endgame, in 2019."
+      ],
+      "heroes": "team",
+      "glow": 3
+    },
+    {
+      "kind": "title",
+      "era": 2,
+      "tag": "YOUR TURN",
+      "states": [
+        {
+          "text": "BEST\nCAMEO?"
+        },
+        {
+          "text": "COMMENT\n& FOLLOW",
+          "at": "Comment"
+        }
+      ],
+      "lines": [
+        "Which Stan Lee cameo is your favourite?",
+        "Comment below, and follow for more."
+      ],
+      "heroes": "team",
+      "glow": 0
+    }
+  ]
+}

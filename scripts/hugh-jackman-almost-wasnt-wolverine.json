@@ -1,0 +1,110 @@
+{
+  "topic": "hugh jackman almost wasnt wolverine",
+  "eras": [
+    "2000",
+    "2017",
+    "2024"
+  ],
+  "caption": "Wolverine was almost played by someone else.\n\nFollow @marvel_verse_shots for a new Marvel story every day.\nUnofficial fan page. Not affiliated with Marvel or Disney.\n#marvel #mcu #avengers #marvelfacts #marvelstudios #reels",
+  "shots": [
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "TRUE STORY",
+      "states": [
+        {
+          "text": "WOLVERINE\nWAS RECAST"
+        }
+      ],
+      "lines": [
+        "Hugh Jackman was not the first choice for Wolverine."
+      ],
+      "heroes": "team",
+      "glow": 0
+    },
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "2000",
+      "states": [
+        {
+          "text": "A LATE\nSWAP"
+        }
+      ],
+      "lines": [
+        "Another actor was cast, but his other film ran late, so the role opened up."
+      ],
+      "heroes": "solo",
+      "glow": 1
+    },
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "LAST MINUTE",
+      "states": [
+        {
+          "text": "JACKMAN\nSTEPS IN"
+        }
+      ],
+      "lines": [
+        "Jackman joined after filming on X-Men had already started."
+      ],
+      "stamp": {
+        "text": "CAST!",
+        "at": "joined"
+      },
+      "heroes": "team",
+      "glow": 2
+    },
+    {
+      "kind": "title",
+      "era": 1,
+      "tag": "17 YEARS",
+      "states": [
+        {
+          "text": "LOGAN\n2017"
+        }
+      ],
+      "lines": [
+        "He played the role for seventeen years, up to Logan."
+      ],
+      "heroes": "team",
+      "glow": 3
+    },
+    {
+      "kind": "counter",
+      "era": 2,
+      "tag": "2024",
+      "prefix": "$",
+      "suffix": "",
+      "value": 1330000000,
+      "at": "Deadpool",
+      "sub": "Deadpool & Wolverine",
+      "lines": [
+        "Then he came back for Deadpool and Wolverine, which made over one point three billion dollars."
+      ],
+      "heroes": "solo",
+      "glow": 0
+    },
+    {
+      "kind": "title",
+      "era": 2,
+      "tag": "YOUR TURN",
+      "states": [
+        {
+          "text": "BEST\nLOGAN FILM?"
+        },
+        {
+          "text": "COMMENT\n& FOLLOW",
+          "at": "Comment"
+        }
+      ],
+      "lines": [
+        "What is your favourite Wolverine moment?",
+        "Comment below, and follow for more."
+      ],
+      "heroes": "team",
+      "glow": 1
+    }
+  ]
+}

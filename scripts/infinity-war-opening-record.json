@@ -1,0 +1,83 @@
+{
+  "topic": "infinity war opening record",
+  "eras": [
+    "2018"
+  ],
+  "caption": "The biggest opening weekend the world had seen.\n\nFollow @marvel_verse_shots for a new Marvel story every day.\nUnofficial fan page. Not affiliated with Marvel or Disney.\n#marvel #mcu #avengers #marvelfacts #marvelstudios #reels",
+  "shots": [
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "TRUE STORY",
+      "states": [
+        {
+          "text": "SNAP\nRECORD"
+        }
+      ],
+      "lines": [
+        "Infinity War opened bigger than any film before it."
+      ],
+      "heroes": "team",
+      "glow": 0
+    },
+    {
+      "kind": "bars",
+      "era": 0,
+      "header": "OPENING\nWEEKEND",
+      "items": [
+        {
+          "label": "USA",
+          "value": 257.7,
+          "display": "$257.7M",
+          "at": "America"
+        },
+        {
+          "label": "WORLD",
+          "value": 640,
+          "display": "$640M",
+          "at": "world"
+        }
+      ],
+      "lines": [
+        "In America, it made two hundred and fifty-seven point seven million.",
+        "Around the world, about six hundred and forty million."
+      ],
+      "glow": 1
+    },
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "THE ENDING",
+      "states": [
+        {
+          "text": "HALF\nVANISHED"
+        }
+      ],
+      "lines": [
+        "And its ending left cinemas in total silence."
+      ],
+      "heroes": "team",
+      "glow": 2
+    },
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "YOUR TURN",
+      "states": [
+        {
+          "text": "WHERE\nWERE YOU?"
+        },
+        {
+          "text": "COMMENT\n& FOLLOW",
+          "at": "Comment"
+        }
+      ],
+      "lines": [
+        "Where were you when you saw the snap?",
+        "Comment below, and follow for more."
+      ],
+      "heroes": "team",
+      "glow": 3
+    }
+  ]
+}

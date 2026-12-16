@@ -1,0 +1,93 @@
+{
+  "topic": "spider-man broke the box office",
+  "eras": [
+    "2002"
+  ],
+  "caption": "The first film ever to make $100M in one weekend.\n\nFollow @marvel_verse_shots for a new Marvel story every day.\nUnofficial fan page. Not affiliated with Marvel or Disney.\n#marvel #mcu #avengers #marvelfacts #marvelstudios #reels",
+  "shots": [
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "TRUE STORY",
+      "states": [
+        {
+          "text": "SPIDEY\nBROKE IT"
+        }
+      ],
+      "lines": [
+        "Spider-Man broke a box office record nobody had broken."
+      ],
+      "heroes": "team",
+      "glow": 0
+    },
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "2002",
+      "states": [
+        {
+          "text": "TOBEY\nMAGUIRE"
+        }
+      ],
+      "lines": [
+        "In 2002, Sam Raimi's Spider-Man swung into cinemas."
+      ],
+      "heroes": "solo",
+      "glow": 1
+    },
+    {
+      "kind": "counter",
+      "era": 0,
+      "tag": "OPENING WEEKEND",
+      "prefix": "$",
+      "suffix": "",
+      "value": 114800000,
+      "at": "one",
+      "sub": "in the US, first ever over $100M",
+      "lines": [
+        "It made one hundred and fourteen point eight million dollars in its first weekend."
+      ],
+      "heroes": "team",
+      "glow": 2
+    },
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "FIRST EVER",
+      "states": [
+        {
+          "text": "OVER\n$100M"
+        }
+      ],
+      "lines": [
+        "It was the first film to make over one hundred million in one weekend."
+      ],
+      "stamp": {
+        "text": "RECORD",
+        "at": "first"
+      },
+      "heroes": "team",
+      "glow": 3
+    },
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "YOUR TURN",
+      "states": [
+        {
+          "text": "BEST\nSPIDEY FILM?"
+        },
+        {
+          "text": "COMMENT\n& FOLLOW",
+          "at": "Comment"
+        }
+      ],
+      "lines": [
+        "Which Spider-Man film is the best?",
+        "Comment below, and follow for more."
+      ],
+      "heroes": "team",
+      "glow": 0
+    }
+  ]
+}

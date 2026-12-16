@@ -1,0 +1,111 @@
+{
+  "topic": "how the infinity saga began",
+  "eras": [
+    "2008",
+    "2012",
+    "2019"
+  ],
+  "caption": "One secret scene after the credits started the biggest saga in movie history.\n\nFollow @marvel_verse_shots for a new Marvel story every day.\nUnofficial fan page. Not affiliated with Marvel or Disney.\n#marvel #mcu #avengers #marvelfacts #marvelstudios #reels",
+  "shots": [
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "TRUE STORY",
+      "states": [
+        {
+          "text": "ONE SECRET\nSCENE"
+        }
+      ],
+      "lines": [
+        "The biggest movie saga ever started with one secret scene."
+      ],
+      "heroes": "team",
+      "glow": 0
+    },
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "2008",
+      "states": [
+        {
+          "text": "AFTER THE\nCREDITS"
+        }
+      ],
+      "lines": [
+        "In 2008, fans who stayed after the Iron Man credits saw Nick Fury walk in."
+      ],
+      "heroes": "solo",
+      "glow": 1
+    },
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "ONE LINE",
+      "states": [
+        {
+          "text": "AVENGERS\nINITIATIVE"
+        }
+      ],
+      "lines": [
+        "He talked about something called the Avengers Initiative.",
+        "Nobody knew if it would really happen."
+      ],
+      "sub": {
+        "text": "a team-up nobody had tried",
+        "at": "Nobody"
+      },
+      "heroes": "team",
+      "glow": 2
+    },
+    {
+      "kind": "counter",
+      "era": 1,
+      "tag": "2012",
+      "prefix": "$",
+      "suffix": "",
+      "value": 1500000000,
+      "at": "Avengers",
+      "sub": "The Avengers, worldwide",
+      "lines": [
+        "Four years later, The Avengers made one and a half billion dollars."
+      ],
+      "heroes": "team",
+      "glow": 3
+    },
+    {
+      "kind": "counter",
+      "era": 2,
+      "tag": "THE SAGA",
+      "prefix": "",
+      "suffix": " FILMS",
+      "value": 23,
+      "at": "twenty-three",
+      "sub": "films in 11 years",
+      "lines": [
+        "The Infinity Saga grew to twenty-three films over eleven years."
+      ],
+      "heroes": "solo",
+      "glow": 0
+    },
+    {
+      "kind": "title",
+      "era": 2,
+      "tag": "YOUR TURN",
+      "states": [
+        {
+          "text": "WHERE DID\nYOU START?"
+        },
+        {
+          "text": "COMMENT\n& FOLLOW",
+          "at": "Comment"
+        }
+      ],
+      "lines": [
+        "Which film got you hooked?",
+        "Comment below, and follow for more."
+      ],
+      "heroes": "team",
+      "glow": 1
+    }
+  ]
+}

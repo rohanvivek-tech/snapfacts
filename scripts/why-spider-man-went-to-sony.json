@@ -1,0 +1,110 @@
+{
+  "topic": "why spider-man went to sony",
+  "eras": [
+    "1999",
+    "2015",
+    "2021"
+  ],
+  "caption": "Why does Sony own Spider-Man's movies? Here's the deal that explains it.\n\nFollow @marvel_verse_shots for a new Marvel story every day.\nUnofficial fan page. Not affiliated with Marvel or Disney.\n#marvel #mcu #avengers #marvelfacts #marvelstudios #reels",
+  "shots": [
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "TRUE STORY",
+      "states": [
+        {
+          "text": "SPIDER-MAN\nWAS SOLD"
+        }
+      ],
+      "lines": [
+        "Marvel once sold Spider-Man's movie rights."
+      ],
+      "heroes": "team",
+      "glow": 0
+    },
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "1999",
+      "states": [
+        {
+          "text": "SONY\nGOT HIM"
+        }
+      ],
+      "lines": [
+        "Short on money, Marvel let the film rights go, and Sony took them in 1999."
+      ],
+      "heroes": "solo",
+      "glow": 1
+    },
+    {
+      "kind": "title",
+      "era": 1,
+      "tag": "2015",
+      "states": [
+        {
+          "text": "A RARE\nDEAL"
+        }
+      ],
+      "lines": [
+        "Then in 2015, Sony and Marvel made a deal to share him."
+      ],
+      "sub": {
+        "text": "Spider-Man joins the MCU",
+        "at": "share"
+      },
+      "heroes": "team",
+      "glow": 2
+    },
+    {
+      "kind": "title",
+      "era": 1,
+      "tag": "2016",
+      "states": [
+        {
+          "text": "CIVIL\nWAR"
+        }
+      ],
+      "lines": [
+        "That is how Spider-Man finally joined the Avengers in Civil War."
+      ],
+      "heroes": "team",
+      "glow": 3
+    },
+    {
+      "kind": "counter",
+      "era": 2,
+      "tag": "NO WAY HOME",
+      "prefix": "$",
+      "suffix": "",
+      "value": 1900000000,
+      "at": "earned",
+      "sub": "worldwide, 2021",
+      "lines": [
+        "And in 2021, No Way Home earned around one point nine billion dollars."
+      ],
+      "heroes": "solo",
+      "glow": 0
+    },
+    {
+      "kind": "title",
+      "era": 2,
+      "tag": "YOUR TURN",
+      "states": [
+        {
+          "text": "BEST\nSPIDEY?"
+        },
+        {
+          "text": "COMMENT\n& FOLLOW",
+          "at": "Comment"
+        }
+      ],
+      "lines": [
+        "Which Spider-Man is your favourite?",
+        "Comment below, and follow for more."
+      ],
+      "heroes": "team",
+      "glow": 1
+    }
+  ]
+}

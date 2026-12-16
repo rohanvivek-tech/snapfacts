@@ -1,0 +1,109 @@
+{
+  "topic": "blade saved marvel movies",
+  "eras": [
+    "1996",
+    "1998",
+    "2000"
+  ],
+  "caption": "The vampire hunter who rescued Marvel at the movies.\n\nFollow @marvel_verse_shots for a new Marvel story every day.\nUnofficial fan page. Not affiliated with Marvel or Disney.\n#marvel #mcu #avengers #marvelfacts #marvelstudios #reels",
+  "shots": [
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "TRUE STORY",
+      "states": [
+        {
+          "text": "BLADE\nSAVED MARVEL"
+        }
+      ],
+      "lines": [
+        "Before Iron Man, a vampire hunter saved Marvel movies."
+      ],
+      "heroes": "team",
+      "glow": 0
+    },
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "1996",
+      "states": [
+        {
+          "text": "BROKE"
+        }
+      ],
+      "lines": [
+        "Marvel had just gone bankrupt, and its films kept failing."
+      ],
+      "stamp": {
+        "text": "BANKRUPT",
+        "at": "bankrupt"
+      },
+      "glow": 1
+    },
+    {
+      "kind": "title",
+      "era": 1,
+      "tag": "1998",
+      "states": [
+        {
+          "text": "BLADE\nARRIVES"
+        }
+      ],
+      "lines": [
+        "Then in 1998, Blade came out, starring Wesley Snipes."
+      ],
+      "heroes": "solo",
+      "glow": 2
+    },
+    {
+      "kind": "counter",
+      "era": 1,
+      "tag": "BOX OFFICE",
+      "prefix": "$",
+      "suffix": "",
+      "value": 130000000,
+      "at": "earned",
+      "sub": "worldwide",
+      "lines": [
+        "It earned about one hundred and thirty million dollars."
+      ],
+      "heroes": "team",
+      "glow": 3
+    },
+    {
+      "kind": "title",
+      "era": 2,
+      "tag": "2000",
+      "states": [
+        {
+          "text": "X-MEN\nNEXT"
+        }
+      ],
+      "lines": [
+        "That success helped open the door for X-Men in 2000."
+      ],
+      "heroes": "team",
+      "glow": 0
+    },
+    {
+      "kind": "title",
+      "era": 2,
+      "tag": "YOUR TURN",
+      "states": [
+        {
+          "text": "BRING\nBLADE BACK?"
+        },
+        {
+          "text": "COMMENT\n& FOLLOW",
+          "at": "Comment"
+        }
+      ],
+      "lines": [
+        "Should Blade come back?",
+        "Comment below, and follow for more."
+      ],
+      "heroes": "team",
+      "glow": 1
+    }
+  ]
+}

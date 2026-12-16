@@ -1,0 +1,103 @@
+{
+  "topic": "endgame beat avatar",
+  "eras": [
+    "2019",
+    "2021"
+  ],
+  "caption": "The box office battle between Endgame and Avatar.\n\nFollow @marvel_verse_shots for a new Marvel story every day.\nUnofficial fan page. Not affiliated with Marvel or Disney.\n#marvel #mcu #avengers #marvelfacts #marvelstudios #reels",
+  "shots": [
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "TRUE STORY",
+      "states": [
+        {
+          "text": "THE BOX\nOFFICE WAR"
+        }
+      ],
+      "lines": [
+        "Endgame once became the biggest film of all time."
+      ],
+      "heroes": "team",
+      "glow": 0
+    },
+    {
+      "kind": "bars",
+      "era": 0,
+      "header": "ALL-TIME\nRECORD",
+      "items": [
+        {
+          "label": "ENDGAME \u00b7 2019",
+          "value": 2.799,
+          "display": "$2.799B",
+          "at": "Endgame"
+        },
+        {
+          "label": "AVATAR \u00b7 2009",
+          "value": 2.79,
+          "display": "$2.79B",
+          "at": "Avatar"
+        }
+      ],
+      "lines": [
+        "In July 2019, Endgame passed Avatar.",
+        "It took the world record."
+      ],
+      "glow": 1
+    },
+    {
+      "kind": "title",
+      "era": 1,
+      "tag": "2021",
+      "states": [
+        {
+          "text": "AVATAR\nSTRIKES BACK"
+        }
+      ],
+      "lines": [
+        "But in 2021, an Avatar re-release took the crown back."
+      ],
+      "stamp": {
+        "text": "BEATEN",
+        "at": "crown"
+      },
+      "heroes": "solo",
+      "glow": 2
+    },
+    {
+      "kind": "title",
+      "era": 1,
+      "tag": "TODAY",
+      "states": [
+        {
+          "text": "STILL\nNUMBER TWO"
+        }
+      ],
+      "lines": [
+        "Endgame is still one of the biggest films ever made."
+      ],
+      "heroes": "team",
+      "glow": 3
+    },
+    {
+      "kind": "title",
+      "era": 1,
+      "tag": "YOUR TURN",
+      "states": [
+        {
+          "text": "SEEN IT\nIN CINEMA?"
+        },
+        {
+          "text": "COMMENT\n& FOLLOW",
+          "at": "Comment"
+        }
+      ],
+      "lines": [
+        "Did you watch Endgame in a cinema?",
+        "Comment below, and follow for more."
+      ],
+      "heroes": "team",
+      "glow": 0
+    }
+  ]
+}

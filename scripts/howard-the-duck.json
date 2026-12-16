@@ -1,0 +1,108 @@
+{
+  "topic": "howard the duck",
+  "eras": [
+    "1986"
+  ],
+  "caption": "Marvel's first big movie was about a duck.\n\nFollow @marvel_verse_shots for a new Marvel story every day.\nUnofficial fan page. Not affiliated with Marvel or Disney.\n#marvel #mcu #avengers #marvelfacts #marvelstudios #reels",
+  "shots": [
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "TRUE STORY",
+      "states": [
+        {
+          "text": "A DUCK\nCAME FIRST"
+        }
+      ],
+      "lines": [
+        "Marvel's first big Hollywood movie starred a duck."
+      ],
+      "heroes": "team",
+      "glow": 0
+    },
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "1986",
+      "states": [
+        {
+          "text": "HOWARD\nTHE DUCK"
+        }
+      ],
+      "lines": [
+        "Howard the Duck came out in 1986."
+      ],
+      "heroes": "solo",
+      "glow": 1
+    },
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "BIG NAME",
+      "states": [
+        {
+          "text": "GEORGE\nLUCAS"
+        }
+      ],
+      "lines": [
+        "It was produced by George Lucas, the Star Wars creator."
+      ],
+      "heroes": "team",
+      "glow": 2
+    },
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "RESULT",
+      "states": [
+        {
+          "text": "A HUGE\nFLOP"
+        }
+      ],
+      "lines": [
+        "Critics hated it, and it flopped."
+      ],
+      "stamp": {
+        "text": "FLOP",
+        "at": "flopped"
+      },
+      "heroes": "team",
+      "glow": 3
+    },
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "LATER",
+      "states": [
+        {
+          "text": "HE CAME\nBACK"
+        }
+      ],
+      "lines": [
+        "Years later, Howard returned in a Guardians cameo."
+      ],
+      "heroes": "team",
+      "glow": 0
+    },
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "YOUR TURN",
+      "states": [
+        {
+          "text": "HEARD OF\nHIM?"
+        },
+        {
+          "text": "COMMENT\n& FOLLOW",
+          "at": "Comment"
+        }
+      ],
+      "lines": [
+        "Had you heard of Howard before?",
+        "Comment below, and follow for more."
+      ],
+      "heroes": "team",
+      "glow": 1
+    }
+  ]
+}

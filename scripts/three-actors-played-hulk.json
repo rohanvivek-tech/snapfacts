@@ -1,0 +1,104 @@
+{
+  "topic": "three actors played hulk",
+  "eras": [
+    "2003",
+    "2008",
+    "2012"
+  ],
+  "caption": "One hero, three different actors.\n\nFollow @marvel_verse_shots for a new Marvel story every day.\nUnofficial fan page. Not affiliated with Marvel or Disney.\n#marvel #mcu #avengers #marvelfacts #marvelstudios #reels",
+  "shots": [
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "TRUE STORY",
+      "states": [
+        {
+          "text": "THREE\nHULKS"
+        }
+      ],
+      "lines": [
+        "The Hulk has been played by three different actors."
+      ],
+      "heroes": "team",
+      "glow": 0
+    },
+    {
+      "kind": "list",
+      "era": 0,
+      "header": "THE\nHULKS",
+      "items": [
+        {
+          "name": "ERIC BANA",
+          "sub": "2003",
+          "at": "Eric"
+        },
+        {
+          "name": "EDWARD NORTON",
+          "sub": "2008",
+          "at": "Edward"
+        },
+        {
+          "name": "MARK RUFFALO",
+          "sub": "2012 on",
+          "at": "Mark"
+        }
+      ],
+      "lines": [
+        "Eric Bana in 2003.",
+        "Edward Norton in 2008.",
+        "And Mark Ruffalo from 2012."
+      ],
+      "glow": 1
+    },
+    {
+      "kind": "title",
+      "era": 2,
+      "tag": "2012",
+      "states": [
+        {
+          "text": "FINALLY\nCLICKED"
+        }
+      ],
+      "lines": [
+        "Ruffalo's Hulk finally clicked with fans in The Avengers."
+      ],
+      "heroes": "solo",
+      "glow": 2
+    },
+    {
+      "kind": "title",
+      "era": 2,
+      "tag": "THE LINE",
+      "states": [
+        {
+          "text": "ALWAYS\nANGRY"
+        }
+      ],
+      "lines": [
+        "His big reveal line became one of the most quoted moments."
+      ],
+      "heroes": "team",
+      "glow": 3
+    },
+    {
+      "kind": "title",
+      "era": 2,
+      "tag": "YOUR TURN",
+      "states": [
+        {
+          "text": "BEST\nHULK?"
+        },
+        {
+          "text": "COMMENT\n& FOLLOW",
+          "at": "Comment"
+        }
+      ],
+      "lines": [
+        "Which Hulk was the best?",
+        "Comment below, and follow for more."
+      ],
+      "heroes": "team",
+      "glow": 0
+    }
+  ]
+}

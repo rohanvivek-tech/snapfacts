@@ -1,0 +1,108 @@
+{
+  "topic": "guardians mixtape record",
+  "eras": [
+    "2014"
+  ],
+  "caption": "A movie soundtrack with zero new songs hit number one.\n\nFollow @marvel_verse_shots for a new Marvel story every day.\nUnofficial fan page. Not affiliated with Marvel or Disney.\n#marvel #mcu #avengers #marvelfacts #marvelstudios #reels",
+  "shots": [
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "TRUE STORY",
+      "states": [
+        {
+          "text": "AWESOME\nMIX"
+        }
+      ],
+      "lines": [
+        "A soundtrack of old songs beat the whole music chart."
+      ],
+      "heroes": "team",
+      "glow": 0
+    },
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "2014",
+      "states": [
+        {
+          "text": "UNKNOWN\nHEROES"
+        }
+      ],
+      "lines": [
+        "In 2014, almost nobody knew the Guardians of the Galaxy."
+      ],
+      "heroes": "team",
+      "glow": 1
+    },
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "THE MUSIC",
+      "states": [
+        {
+          "text": "1970s\nHITS"
+        }
+      ],
+      "lines": [
+        "Star-Lord's mixtape was full of classic seventies songs."
+      ],
+      "heroes": "solo",
+      "glow": 2
+    },
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "BILLBOARD",
+      "states": [
+        {
+          "text": "NUMBER\nONE"
+        }
+      ],
+      "lines": [
+        "The soundtrack hit number one on the Billboard two hundred."
+      ],
+      "stamp": {
+        "text": "NO. 1",
+        "at": "number"
+      },
+      "heroes": "team",
+      "glow": 3
+    },
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "A FIRST",
+      "states": [
+        {
+          "text": "NO NEW\nSONGS"
+        }
+      ],
+      "lines": [
+        "It was the first soundtrack of only old songs to do that."
+      ],
+      "heroes": "team",
+      "glow": 0
+    },
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "YOUR TURN",
+      "states": [
+        {
+          "text": "FAVE\nTRACK?"
+        },
+        {
+          "text": "COMMENT\n& FOLLOW",
+          "at": "Comment"
+        }
+      ],
+      "lines": [
+        "What is your favourite Awesome Mix song?",
+        "Comment below, and follow for more."
+      ],
+      "heroes": "team",
+      "glow": 1
+    }
+  ]
+}

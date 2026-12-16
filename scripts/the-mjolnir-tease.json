@@ -1,0 +1,109 @@
+{
+  "topic": "the mjolnir tease",
+  "eras": [
+    "2015",
+    "2019"
+  ],
+  "caption": "Marvel hid a clue four years before the payoff.\n\nFollow @marvel_verse_shots for a new Marvel story every day.\nUnofficial fan page. Not affiliated with Marvel or Disney.\n#marvel #mcu #avengers #marvelfacts #marvelstudios #reels",
+  "shots": [
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "TRUE STORY",
+      "states": [
+        {
+          "text": "A HIDDEN\nCLUE"
+        }
+      ],
+      "lines": [
+        "Marvel hid a clue four years early."
+      ],
+      "heroes": "team",
+      "glow": 0
+    },
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "2015",
+      "states": [
+        {
+          "text": "THE\nPARTY"
+        }
+      ],
+      "lines": [
+        "In Age of Ultron, the heroes all tried to lift Thor's hammer."
+      ],
+      "heroes": "team",
+      "glow": 1
+    },
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "WATCH CLOSELY",
+      "states": [
+        {
+          "text": "IT\nMOVED"
+        }
+      ],
+      "lines": [
+        "When Captain America tried, it moved, just a little."
+      ],
+      "stamp": {
+        "text": "IT MOVED",
+        "at": "moved"
+      },
+      "heroes": "team",
+      "glow": 2
+    },
+    {
+      "kind": "title",
+      "era": 1,
+      "tag": "2019",
+      "states": [
+        {
+          "text": "WORTHY"
+        }
+      ],
+      "lines": [
+        "In Endgame, he finally lifted it."
+      ],
+      "heroes": "solo",
+      "glow": 3
+    },
+    {
+      "kind": "title",
+      "era": 1,
+      "tag": "THE REACTION",
+      "states": [
+        {
+          "text": "CINEMAS\nERUPTED"
+        }
+      ],
+      "lines": [
+        "Cinemas around the world went wild."
+      ],
+      "heroes": "team",
+      "glow": 0
+    },
+    {
+      "kind": "title",
+      "era": 1,
+      "tag": "YOUR TURN",
+      "states": [
+        {
+          "text": "BEST\nMOMENT?"
+        },
+        {
+          "text": "COMMENT\n& FOLLOW",
+          "at": "Comment"
+        }
+      ],
+      "lines": [
+        "Was that the best moment in Endgame?",
+        "Comment below, and follow for more."
+      ],
+      "heroes": "team",
+      "glow": 1
+    }
+  ]
+}

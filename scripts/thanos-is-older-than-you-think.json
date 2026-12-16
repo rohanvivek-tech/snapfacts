@@ -1,0 +1,106 @@
+{
+  "topic": "thanos is older than you think",
+  "eras": [
+    "1973",
+    "1991",
+    "2018"
+  ],
+  "caption": "Thanos was waiting 45 years for his big moment.\n\nFollow @marvel_verse_shots for a new Marvel story every day.\nUnofficial fan page. Not affiliated with Marvel or Disney.\n#marvel #mcu #avengers #marvelfacts #marvelstudios #reels",
+  "shots": [
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "TRUE STORY",
+      "states": [
+        {
+          "text": "THANOS IS\nOLD"
+        }
+      ],
+      "lines": [
+        "Thanos is much older than the MCU."
+      ],
+      "heroes": "team",
+      "glow": 0
+    },
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "1973",
+      "states": [
+        {
+          "text": "FIRST\nAPPEARANCE"
+        }
+      ],
+      "lines": [
+        "He first appeared in an Iron Man comic in 1973."
+      ],
+      "heroes": "solo",
+      "glow": 1
+    },
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "HIS CREATOR",
+      "states": [
+        {
+          "text": "JIM\nSTARLIN"
+        }
+      ],
+      "lines": [
+        "He was created by writer and artist Jim Starlin."
+      ],
+      "heroes": "team",
+      "glow": 2
+    },
+    {
+      "kind": "title",
+      "era": 1,
+      "tag": "1991",
+      "states": [
+        {
+          "text": "INFINITY\nGAUNTLET"
+        }
+      ],
+      "lines": [
+        "In 1991, the Infinity Gauntlet comic made him a legend."
+      ],
+      "heroes": "team",
+      "glow": 3
+    },
+    {
+      "kind": "counter",
+      "era": 2,
+      "tag": "2018",
+      "prefix": "$",
+      "suffix": "",
+      "value": 640000000,
+      "at": "opening",
+      "sub": "global opening weekend",
+      "lines": [
+        "In 2018, Infinity War had a record global opening of about six hundred and forty million dollars."
+      ],
+      "heroes": "solo",
+      "glow": 0
+    },
+    {
+      "kind": "title",
+      "era": 2,
+      "tag": "YOUR TURN",
+      "states": [
+        {
+          "text": "WAS HE\nRIGHT?"
+        },
+        {
+          "text": "COMMENT\n& FOLLOW",
+          "at": "Comment"
+        }
+      ],
+      "lines": [
+        "Was Thanos right?",
+        "Comment below, and follow for more."
+      ],
+      "heroes": "team",
+      "glow": 1
+    }
+  ]
+}

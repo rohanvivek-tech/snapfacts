@@ -1,0 +1,101 @@
+{
+  "topic": "black panther made history",
+  "eras": [
+    "2018",
+    "2019"
+  ],
+  "caption": "Black Panther changed what a superhero film could do.\n\nFollow @marvel_verse_shots for a new Marvel story every day.\nUnofficial fan page. Not affiliated with Marvel or Disney.\n#marvel #mcu #avengers #marvelfacts #marvelstudios #reels",
+  "shots": [
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "TRUE STORY",
+      "states": [
+        {
+          "text": "WAKANDA\nFOREVER"
+        }
+      ],
+      "lines": [
+        "Black Panther did something no superhero film had done."
+      ],
+      "heroes": "team",
+      "glow": 0
+    },
+    {
+      "kind": "counter",
+      "era": 0,
+      "tag": "2018",
+      "prefix": "$",
+      "suffix": "",
+      "value": 1300000000,
+      "at": "billion",
+      "sub": "worldwide",
+      "lines": [
+        "In 2018, it made over one point three billion dollars."
+      ],
+      "heroes": "team",
+      "glow": 1
+    },
+    {
+      "kind": "title",
+      "era": 1,
+      "tag": "OSCARS",
+      "states": [
+        {
+          "text": "BEST\nPICTURE NOD"
+        }
+      ],
+      "lines": [
+        "It became the first superhero film nominated for Best Picture."
+      ],
+      "heroes": "solo",
+      "glow": 2
+    },
+    {
+      "kind": "list",
+      "era": 1,
+      "header": "OSCAR\nWINS",
+      "items": [
+        {
+          "name": "COSTUMES",
+          "sub": "won",
+          "at": "costume"
+        },
+        {
+          "name": "PRODUCTION DESIGN",
+          "sub": "won",
+          "at": "design"
+        },
+        {
+          "name": "SCORE",
+          "sub": "won",
+          "at": "score"
+        }
+      ],
+      "lines": [
+        "And it won three Oscars: costume, production design, and score."
+      ],
+      "glow": 3
+    },
+    {
+      "kind": "title",
+      "era": 1,
+      "tag": "YOUR TURN",
+      "states": [
+        {
+          "text": "FAVE\nSCENE?"
+        },
+        {
+          "text": "COMMENT\n& FOLLOW",
+          "at": "Comment"
+        }
+      ],
+      "lines": [
+        "What is your favourite Wakanda moment?",
+        "Comment below, and follow for more."
+      ],
+      "heroes": "team",
+      "glow": 0
+    }
+  ]
+}

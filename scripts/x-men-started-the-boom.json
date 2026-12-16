@@ -1,0 +1,105 @@
+{
+  "topic": "x-men started the boom",
+  "eras": [
+    "2000",
+    "2026"
+  ],
+  "caption": "The film that started the modern superhero boom.\n\nFollow @marvel_verse_shots for a new Marvel story every day.\nUnofficial fan page. Not affiliated with Marvel or Disney.\n#marvel #mcu #avengers #marvelfacts #marvelstudios #reels",
+  "shots": [
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "TRUE STORY",
+      "states": [
+        {
+          "text": "THE FILM\nTHAT STARTED IT"
+        }
+      ],
+      "lines": [
+        "Before the MCU, one film started the superhero boom."
+      ],
+      "heroes": "team",
+      "glow": 0
+    },
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "2000",
+      "states": [
+        {
+          "text": "X-MEN"
+        }
+      ],
+      "lines": [
+        "X-Men came out in 2000 and was a surprise hit."
+      ],
+      "heroes": "team",
+      "glow": 1
+    },
+    {
+      "kind": "counter",
+      "era": 0,
+      "tag": "BOX OFFICE",
+      "prefix": "$",
+      "suffix": "",
+      "value": 296000000,
+      "at": "nearly",
+      "sub": "worldwide",
+      "lines": [
+        "It made nearly three hundred million dollars around the world."
+      ],
+      "heroes": "solo",
+      "glow": 2
+    },
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "THE EFFECT",
+      "states": [
+        {
+          "text": "STUDIOS\nTOOK NOTE"
+        }
+      ],
+      "lines": [
+        "After that, every studio wanted superhero films."
+      ],
+      "heroes": "solo",
+      "glow": 3
+    },
+    {
+      "kind": "title",
+      "era": 1,
+      "tag": "NOW",
+      "states": [
+        {
+          "text": "MUTANTS\nRETURN"
+        }
+      ],
+      "lines": [
+        "And now the X-Men are part of the MCU's future."
+      ],
+      "heroes": "team",
+      "glow": 0
+    },
+    {
+      "kind": "title",
+      "era": 1,
+      "tag": "YOUR TURN",
+      "states": [
+        {
+          "text": "FAVE\nMUTANT?"
+        },
+        {
+          "text": "COMMENT\n& FOLLOW",
+          "at": "Comment"
+        }
+      ],
+      "lines": [
+        "Who is your favourite mutant?",
+        "Comment below, and follow for more."
+      ],
+      "heroes": "team",
+      "glow": 1
+    }
+  ]
+}

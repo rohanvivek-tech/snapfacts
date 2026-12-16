@@ -1,0 +1,109 @@
+{
+  "topic": "the deadpool footage leak",
+  "eras": [
+    "2014",
+    "2016"
+  ],
+  "caption": "A leaked test clip is the reason Deadpool exists.\n\nFollow @marvel_verse_shots for a new Marvel story every day.\nUnofficial fan page. Not affiliated with Marvel or Disney.\n#marvel #mcu #avengers #marvelfacts #marvelstudios #reels",
+  "shots": [
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "TRUE STORY",
+      "states": [
+        {
+          "text": "A LEAK\nSAVED HIM"
+        }
+      ],
+      "lines": [
+        "Deadpool only got made because of a leak."
+      ],
+      "heroes": "team",
+      "glow": 0
+    },
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "2014",
+      "states": [
+        {
+          "text": "TEST\nFOOTAGE"
+        }
+      ],
+      "lines": [
+        "In 2014, a short test clip of Deadpool leaked online."
+      ],
+      "heroes": "solo",
+      "glow": 1
+    },
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "THE FANS",
+      "states": [
+        {
+          "text": "THE WEB\nWENT WILD"
+        }
+      ],
+      "lines": [
+        "Fans loved it, and the studio finally said yes."
+      ],
+      "stamp": {
+        "text": "GREENLIT",
+        "at": "yes"
+      },
+      "heroes": "team",
+      "glow": 2
+    },
+    {
+      "kind": "counter",
+      "era": 1,
+      "tag": "2016",
+      "prefix": "$",
+      "suffix": "",
+      "value": 780000000,
+      "at": "made",
+      "sub": "on a small budget",
+      "lines": [
+        "The movie came out in 2016 and made around seven hundred and eighty million dollars."
+      ],
+      "heroes": "team",
+      "glow": 3
+    },
+    {
+      "kind": "title",
+      "era": 1,
+      "tag": "RECORD",
+      "states": [
+        {
+          "text": "R-RATED\nHIT"
+        }
+      ],
+      "lines": [
+        "It was one of the biggest R-rated films ever at the time."
+      ],
+      "heroes": "solo",
+      "glow": 0
+    },
+    {
+      "kind": "title",
+      "era": 1,
+      "tag": "YOUR TURN",
+      "states": [
+        {
+          "text": "LEAK OR\nLUCK?"
+        },
+        {
+          "text": "COMMENT\n& FOLLOW",
+          "at": "Comment"
+        }
+      ],
+      "lines": [
+        "Was it the leak or the fans?",
+        "Comment below, and follow for more."
+      ],
+      "heroes": "team",
+      "glow": 1
+    }
+  ]
+}

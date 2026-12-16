@@ -1,0 +1,93 @@
+{
+  "topic": "the avengers opening record",
+  "eras": [
+    "2012"
+  ],
+  "caption": "The first film to open above $200 million in the US.\n\nFollow @marvel_verse_shots for a new Marvel story every day.\nUnofficial fan page. Not affiliated with Marvel or Disney.\n#marvel #mcu #avengers #marvelfacts #marvelstudios #reels",
+  "shots": [
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "TRUE STORY",
+      "states": [
+        {
+          "text": "THEY\nASSEMBLED"
+        }
+      ],
+      "lines": [
+        "The first Avengers film smashed a huge record."
+      ],
+      "heroes": "team",
+      "glow": 0
+    },
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "2012",
+      "states": [
+        {
+          "text": "SIX\nHEROES"
+        }
+      ],
+      "lines": [
+        "In 2012, six heroes shared the screen for the first time."
+      ],
+      "heroes": "team",
+      "glow": 1
+    },
+    {
+      "kind": "counter",
+      "era": 0,
+      "tag": "OPENING",
+      "prefix": "$",
+      "suffix": "",
+      "value": 207400000,
+      "at": "two",
+      "sub": "in the US, a record",
+      "lines": [
+        "It made two hundred and seven point four million dollars in its first weekend."
+      ],
+      "heroes": "solo",
+      "glow": 2
+    },
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "FIRST EVER",
+      "states": [
+        {
+          "text": "OVER\n$200M"
+        }
+      ],
+      "lines": [
+        "It was the first film to open above two hundred million in America."
+      ],
+      "stamp": {
+        "text": "RECORD",
+        "at": "first"
+      },
+      "heroes": "team",
+      "glow": 3
+    },
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "YOUR TURN",
+      "states": [
+        {
+          "text": "FAVE\nAVENGER?"
+        },
+        {
+          "text": "COMMENT\n& FOLLOW",
+          "at": "Comment"
+        }
+      ],
+      "lines": [
+        "Who is your favourite original Avenger?",
+        "Comment below, and follow for more."
+      ],
+      "heroes": "team",
+      "glow": 0
+    }
+  ]
+}

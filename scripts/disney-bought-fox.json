@@ -1,0 +1,110 @@
+{
+  "topic": "disney bought fox",
+  "eras": [
+    "1994",
+    "2019",
+    "2025"
+  ],
+  "caption": "How the X-Men and Fantastic Four came home.\n\nFollow @marvel_verse_shots for a new Marvel story every day.\nUnofficial fan page. Not affiliated with Marvel or Disney.\n#marvel #mcu #avengers #marvelfacts #marvelstudios #reels",
+  "shots": [
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "TRUE STORY",
+      "states": [
+        {
+          "text": "THE HEROES\nCAME HOME"
+        }
+      ],
+      "lines": [
+        "The X-Men were stuck at another studio for decades."
+      ],
+      "heroes": "team",
+      "glow": 0
+    },
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "1990s",
+      "states": [
+        {
+          "text": "FOX\nHAD THEM"
+        }
+      ],
+      "lines": [
+        "Fox owned the film rights to the X-Men and the Fantastic Four."
+      ],
+      "heroes": "solo",
+      "glow": 1
+    },
+    {
+      "kind": "counter",
+      "era": 1,
+      "tag": "2019",
+      "prefix": "$",
+      "suffix": "",
+      "value": 71300000000,
+      "at": "seventy-one",
+      "sub": "Disney buys Fox",
+      "lines": [
+        "Then in 2019, Disney bought Fox for seventy-one point three billion dollars."
+      ],
+      "heroes": "team",
+      "glow": 2
+    },
+    {
+      "kind": "title",
+      "era": 1,
+      "tag": "RESULT",
+      "states": [
+        {
+          "text": "RIGHTS\nRETURNED"
+        }
+      ],
+      "lines": [
+        "That brought the X-Men and the Fantastic Four back to Marvel."
+      ],
+      "stamp": {
+        "text": "HOME!",
+        "at": "back"
+      },
+      "heroes": "team",
+      "glow": 3
+    },
+    {
+      "kind": "title",
+      "era": 2,
+      "tag": "NOW",
+      "states": [
+        {
+          "text": "TOGETHER\nAT LAST"
+        }
+      ],
+      "lines": [
+        "Now they can finally team up with the Avengers."
+      ],
+      "heroes": "team",
+      "glow": 0
+    },
+    {
+      "kind": "title",
+      "era": 2,
+      "tag": "YOUR TURN",
+      "states": [
+        {
+          "text": "WHO\nFIRST?"
+        },
+        {
+          "text": "COMMENT\n& FOLLOW",
+          "at": "Comment"
+        }
+      ],
+      "lines": [
+        "Which X-Men hero do you want first?",
+        "Comment below, and follow for more."
+      ],
+      "heroes": "team",
+      "glow": 1
+    }
+  ]
+}

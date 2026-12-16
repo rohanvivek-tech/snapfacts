@@ -1,0 +1,111 @@
+{
+  "topic": "spider-man was a last issue",
+  "eras": [
+    "1962",
+    "2021"
+  ],
+  "caption": "Spider-Man debuted in a comic that was about to be cancelled.\n\nFollow @marvel_verse_shots for a new Marvel story every day.\nUnofficial fan page. Not affiliated with Marvel or Disney.\n#marvel #mcu #avengers #marvelfacts #marvelstudios #reels",
+  "shots": [
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "TRUE STORY",
+      "states": [
+        {
+          "text": "BORN IN A\nDYING BOOK"
+        }
+      ],
+      "lines": [
+        "Spider-Man first appeared in a comic that was being cancelled."
+      ],
+      "heroes": "team",
+      "glow": 0
+    },
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "1962",
+      "states": [
+        {
+          "text": "THE LAST\nISSUE"
+        }
+      ],
+      "lines": [
+        "Amazing Fantasy issue fifteen was the final issue of the series."
+      ],
+      "heroes": "solo",
+      "glow": 1
+    },
+    {
+      "kind": "list",
+      "era": 0,
+      "header": "THE\nCREATORS",
+      "items": [
+        {
+          "name": "STAN LEE",
+          "sub": "writer",
+          "at": "Stan"
+        },
+        {
+          "name": "STEVE DITKO",
+          "sub": "artist",
+          "at": "Steve"
+        }
+      ],
+      "lines": [
+        "Stan Lee and Steve Ditko slipped the new hero in."
+      ],
+      "glow": 2
+    },
+    {
+      "kind": "counter",
+      "era": 0,
+      "tag": "PRICE IN 1962",
+      "prefix": "",
+      "suffix": " CENTS",
+      "value": 12,
+      "at": "twelve",
+      "sub": "cover price",
+      "lines": [
+        "It cost just twelve cents."
+      ],
+      "heroes": "team",
+      "glow": 3
+    },
+    {
+      "kind": "counter",
+      "era": 1,
+      "tag": "2021",
+      "prefix": "$",
+      "suffix": "",
+      "value": 3600000,
+      "at": "million",
+      "sub": "record comic sale",
+      "lines": [
+        "In 2021, one copy sold for three point six million dollars."
+      ],
+      "heroes": "solo",
+      "glow": 0
+    },
+    {
+      "kind": "title",
+      "era": 1,
+      "tag": "YOUR TURN",
+      "states": [
+        {
+          "text": "WOULD YOU\nSELL IT?"
+        },
+        {
+          "text": "COMMENT\n& FOLLOW",
+          "at": "Comment"
+        }
+      ],
+      "lines": [
+        "Would you sell it, or keep it?",
+        "Comment below, and follow for more."
+      ],
+      "heroes": "team",
+      "glow": 1
+    }
+  ]
+}

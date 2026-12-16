@@ -1,0 +1,95 @@
+{
+  "topic": "ant-man director change",
+  "eras": [
+    "2006",
+    "2014",
+    "2015"
+  ],
+  "caption": "The director who worked on Ant-Man for years, then left.\n\nFollow @marvel_verse_shots for a new Marvel story every day.\nUnofficial fan page. Not affiliated with Marvel or Disney.\n#marvel #mcu #avengers #marvelfacts #marvelstudios #reels",
+  "shots": [
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "TRUE STORY",
+      "states": [
+        {
+          "text": "THE\nDIRECTOR LEFT"
+        }
+      ],
+      "lines": [
+        "Ant-Man lost its director just before filming."
+      ],
+      "heroes": "team",
+      "glow": 0
+    },
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "2006",
+      "states": [
+        {
+          "text": "YEARS OF\nWORK"
+        }
+      ],
+      "lines": [
+        "Edgar Wright had been developing Ant-Man for about eight years."
+      ],
+      "heroes": "solo",
+      "glow": 1
+    },
+    {
+      "kind": "title",
+      "era": 1,
+      "tag": "2014",
+      "states": [
+        {
+          "text": "HE\nWALKED"
+        }
+      ],
+      "lines": [
+        "In 2014, he left over creative differences."
+      ],
+      "stamp": {
+        "text": "EXIT",
+        "at": "left"
+      },
+      "heroes": "team",
+      "glow": 2
+    },
+    {
+      "kind": "title",
+      "era": 2,
+      "tag": "2015",
+      "states": [
+        {
+          "text": "IT STILL\nWORKED"
+        }
+      ],
+      "lines": [
+        "Peyton Reed took over, and Ant-Man came out in 2015."
+      ],
+      "heroes": "team",
+      "glow": 3
+    },
+    {
+      "kind": "title",
+      "era": 2,
+      "tag": "YOUR TURN",
+      "states": [
+        {
+          "text": "WHAT\nIF?"
+        },
+        {
+          "text": "COMMENT\n& FOLLOW",
+          "at": "Comment"
+        }
+      ],
+      "lines": [
+        "What would Wright's version have looked like?",
+        "Comment below, and follow for more."
+      ],
+      "heroes": "team",
+      "glow": 0
+    }
+  ]
+}

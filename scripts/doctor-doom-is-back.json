@@ -1,0 +1,95 @@
+{
+  "topic": "doctor doom is back",
+  "eras": [
+    "1962",
+    "2024",
+    "2026"
+  ],
+  "caption": "Marvel's greatest villain, and a very famous face.\n\nFollow @marvel_verse_shots for a new Marvel story every day.\nUnofficial fan page. Not affiliated with Marvel or Disney.\n#marvel #mcu #avengers #marvelfacts #marvelstudios #reels",
+  "shots": [
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "TRUE STORY",
+      "states": [
+        {
+          "text": "DOOM\nIS BACK"
+        }
+      ],
+      "lines": [
+        "Marvel's greatest villain is finally here."
+      ],
+      "heroes": "team",
+      "glow": 0
+    },
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "1962",
+      "states": [
+        {
+          "text": "FANTASTIC\nFOUR #5"
+        }
+      ],
+      "lines": [
+        "Doctor Doom first appeared in Fantastic Four issue five, in 1962."
+      ],
+      "heroes": "solo",
+      "glow": 1
+    },
+    {
+      "kind": "title",
+      "era": 1,
+      "tag": "2024",
+      "states": [
+        {
+          "text": "THE BIG\nREVEAL"
+        }
+      ],
+      "lines": [
+        "In 2024, at Comic-Con, Robert Downey Junior was revealed as Doom."
+      ],
+      "stamp": {
+        "text": "SHOCK",
+        "at": "revealed"
+      },
+      "heroes": "team",
+      "glow": 2
+    },
+    {
+      "kind": "title",
+      "era": 2,
+      "tag": "2026",
+      "states": [
+        {
+          "text": "AVENGERS:\nDOOMSDAY"
+        }
+      ],
+      "lines": [
+        "Now he leads Avengers: Doomsday."
+      ],
+      "heroes": "team",
+      "glow": 3
+    },
+    {
+      "kind": "title",
+      "era": 2,
+      "tag": "YOUR TURN",
+      "states": [
+        {
+          "text": "GOOD\nCHOICE?"
+        },
+        {
+          "text": "COMMENT\n& FOLLOW",
+          "at": "Comment"
+        }
+      ],
+      "lines": [
+        "Was Downey the right choice?",
+        "Comment below, and follow for more."
+      ],
+      "heroes": "team",
+      "glow": 0
+    }
+  ]
+}

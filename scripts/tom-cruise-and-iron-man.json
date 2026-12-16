@@ -1,0 +1,110 @@
+{
+  "topic": "tom cruise and iron man",
+  "eras": [
+    "1990s",
+    "2006",
+    "2008"
+  ],
+  "caption": "Before Robert Downey Jr., Iron Man was linked to a very different star.\n\nFollow @marvel_verse_shots for a new Marvel story every day.\nUnofficial fan page. Not affiliated with Marvel or Disney.\n#marvel #mcu #avengers #marvelfacts #marvelstudios #reels",
+  "shots": [
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "WHAT IF",
+      "states": [
+        {
+          "text": "TOM CRUISE\nAS IRON MAN?"
+        }
+      ],
+      "lines": [
+        "Iron Man was once linked to Tom Cruise."
+      ],
+      "heroes": "team",
+      "glow": 0
+    },
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "LATE 1990s",
+      "states": [
+        {
+          "text": "ANOTHER\nSTUDIO"
+        }
+      ],
+      "lines": [
+        "In the late nineties, another studio held the rights, and Cruise was in talks."
+      ],
+      "heroes": "solo",
+      "glow": 1
+    },
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "HIS WORDS",
+      "states": [
+        {
+          "text": "NOT\nCLOSE"
+        }
+      ],
+      "lines": [
+        "Cruise later said he was never close to playing the part."
+      ],
+      "sub": {
+        "text": "and praised Downey",
+        "at": "never"
+      },
+      "heroes": "team",
+      "glow": 2
+    },
+    {
+      "kind": "title",
+      "era": 1,
+      "tag": "2006",
+      "states": [
+        {
+          "text": "A RISKY\nPICK"
+        }
+      ],
+      "lines": [
+        "Marvel Studios took a risk on Robert Downey Junior instead."
+      ],
+      "heroes": "team",
+      "glow": 3
+    },
+    {
+      "kind": "title",
+      "era": 2,
+      "tag": "2008",
+      "states": [
+        {
+          "text": "IRON MAN\nIS BORN"
+        }
+      ],
+      "lines": [
+        "Iron Man came out in 2008 and launched the whole MCU."
+      ],
+      "heroes": "solo",
+      "glow": 0
+    },
+    {
+      "kind": "title",
+      "era": 2,
+      "tag": "YOUR TURN",
+      "states": [
+        {
+          "text": "WHO ELSE\nCOULD?"
+        },
+        {
+          "text": "COMMENT\n& FOLLOW",
+          "at": "Comment"
+        }
+      ],
+      "lines": [
+        "Who else could have played Tony Stark?",
+        "Comment below, and follow for more."
+      ],
+      "heroes": "team",
+      "glow": 1
+    }
+  ]
+}

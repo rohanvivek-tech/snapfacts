@@ -1,0 +1,117 @@
+{
+  "topic": "how kevin feige built the mcu",
+  "eras": [
+    "2000",
+    "2007",
+    "2019"
+  ],
+  "caption": "From assistant to the boss of the biggest film franchise ever.\n\nFollow @marvel_verse_shots for a new Marvel story every day.\nUnofficial fan page. Not affiliated with Marvel or Disney.\n#marvel #mcu #avengers #marvelfacts #marvelstudios #reels",
+  "shots": [
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "TRUE STORY",
+      "states": [
+        {
+          "text": "FROM HELPER\nTO BOSS"
+        }
+      ],
+      "lines": [
+        "The man behind the MCU started near the bottom."
+      ],
+      "heroes": "team",
+      "glow": 0
+    },
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "2000",
+      "states": [
+        {
+          "text": "X-MEN\nSET"
+        }
+      ],
+      "lines": [
+        "Kevin Feige worked as an associate producer on X-Men in 2000."
+      ],
+      "heroes": "solo",
+      "glow": 1
+    },
+    {
+      "kind": "title",
+      "era": 1,
+      "tag": "2007",
+      "states": [
+        {
+          "text": "IN\nCHARGE"
+        }
+      ],
+      "lines": [
+        "By 2007, he was running production at Marvel Studios."
+      ],
+      "sub": {
+        "text": "age 33",
+        "at": "running"
+      },
+      "heroes": "team",
+      "glow": 2
+    },
+    {
+      "kind": "list",
+      "era": 1,
+      "header": "HIS BIG\nIDEA",
+      "items": [
+        {
+          "name": "ONE UNIVERSE",
+          "sub": "every film connected",
+          "at": "connected"
+        },
+        {
+          "name": "POST-CREDITS",
+          "sub": "tease the next one",
+          "at": "teased"
+        }
+      ],
+      "lines": [
+        "His big idea was simple: every film connected.",
+        "Each one teased the next."
+      ],
+      "glow": 3
+    },
+    {
+      "kind": "counter",
+      "era": 2,
+      "tag": "2019",
+      "prefix": "$",
+      "suffix": "",
+      "value": 2799000000,
+      "at": "Endgame",
+      "sub": "Avengers: Endgame",
+      "lines": [
+        "It led to Endgame, which earned almost two point eight billion dollars."
+      ],
+      "heroes": "team",
+      "glow": 0
+    },
+    {
+      "kind": "title",
+      "era": 2,
+      "tag": "YOUR TURN",
+      "states": [
+        {
+          "text": "BEST\nMCU FILM?"
+        },
+        {
+          "text": "COMMENT\n& FOLLOW",
+          "at": "Comment"
+        }
+      ],
+      "lines": [
+        "Which MCU film is the best?",
+        "Comment below, and follow for more."
+      ],
+      "heroes": "team",
+      "glow": 1
+    }
+  ]
+}

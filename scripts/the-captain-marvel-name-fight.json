@@ -1,0 +1,94 @@
+{
+  "topic": "the captain marvel name fight",
+  "eras": [
+    "1967",
+    "2019"
+  ],
+  "caption": "Why there are two heroes called Captain Marvel.\n\nFollow @marvel_verse_shots for a new Marvel story every day.\nUnofficial fan page. Not affiliated with Marvel or Disney.\n#marvel #mcu #avengers #marvelfacts #marvelstudios #reels",
+  "shots": [
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "TRUE STORY",
+      "states": [
+        {
+          "text": "TWO CAPTAIN\nMARVELS"
+        }
+      ],
+      "lines": [
+        "Two companies once had a hero called Captain Marvel."
+      ],
+      "heroes": "team",
+      "glow": 0
+    },
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "THE OTHER ONE",
+      "states": [
+        {
+          "text": "THE ONE\nNOW CALLED SHAZAM"
+        }
+      ],
+      "lines": [
+        "Another publisher's Captain Marvel is now known as Shazam."
+      ],
+      "heroes": "solo",
+      "glow": 1
+    },
+    {
+      "kind": "title",
+      "era": 0,
+      "tag": "1967",
+      "states": [
+        {
+          "text": "MARVEL\nGRABBED IT"
+        }
+      ],
+      "lines": [
+        "In 1967, Marvel made its own Captain Marvel to secure the name."
+      ],
+      "stamp": {
+        "text": "MINE",
+        "at": "secure"
+      },
+      "heroes": "team",
+      "glow": 2
+    },
+    {
+      "kind": "counter",
+      "era": 1,
+      "tag": "2019",
+      "prefix": "$",
+      "suffix": "",
+      "value": 1100000000,
+      "at": "billion",
+      "sub": "Captain Marvel, worldwide",
+      "lines": [
+        "In 2019, the Captain Marvel film made over one point one billion dollars."
+      ],
+      "heroes": "team",
+      "glow": 3
+    },
+    {
+      "kind": "title",
+      "era": 1,
+      "tag": "YOUR TURN",
+      "states": [
+        {
+          "text": "WHICH\nONE?"
+        },
+        {
+          "text": "COMMENT\n& FOLLOW",
+          "at": "Comment"
+        }
+      ],
+      "lines": [
+        "Which Captain Marvel did you know first?",
+        "Comment below, and follow for more."
+      ],
+      "heroes": "team",
+      "glow": 0
+    }
+  ]
+}
