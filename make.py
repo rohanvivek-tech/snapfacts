@@ -187,7 +187,17 @@ def free_voice(lines, mock):
             samples, words = elevenlabs(line, ROOT / "build" / f"line{i}.mp3")
         else:
             path = ROOT / "build" / f"line{i}.mp3"
-            words = asyncio.run(tts(line, path))
+            for attempt in range(4):  # the free voice service sometimes drops a request
+                try:
+                    words = asyncio.run(tts(line, path))
+                    if words:
+                        break
+                except Exception as e:
+                    print(f"  voice retry {attempt + 1}: {e}")
+                import time
+                time.sleep(5 * (attempt + 1))
+            else:
+                sys.exit(f"voice service failed for: {line}")
             audio = decode(path)
             a, b = max(0, words[0][1] - 0.03), words[-1][2] + 0.1
             samples = audio[int(a * SR):int(b * SR)]
