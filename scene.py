@@ -107,9 +107,9 @@ def backdrop(pal_i, variant, seed):
     return arr.clip(0, 255).astype(np.uint8)
 
 
-def head(chibi_rgba, size=60):
+def head(chibi_rgba, size=60, box=(40, 20, 260, 240)):
     """Round avatar from the top of a chibi sprite."""
-    crop = Image.fromarray(chibi_rgba).crop((40, 20, 260, 240)).resize((size, size), Image.LANCZOS)
+    crop = Image.fromarray(chibi_rgba).crop(box).resize((size, size), Image.LANCZOS)
     bg = Image.new("RGBA", (size, size), (255, 255, 255, 0))
     mask = Image.new("L", (size, size))
     ImageDraw.Draw(mask).ellipse((0, 0, size - 1, size - 1), fill=255)

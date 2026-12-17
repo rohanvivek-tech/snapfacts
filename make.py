@@ -373,6 +373,26 @@ def rays_layer():
     return (rays * 26).astype(np.uint8)
 
 
+PROP_WORDS = [
+    ("money", ("$", "dollar", "million", "billion", "money", "price", "paid", "bought", "cents", "loan")),
+    ("comic", ("comic", "issue", "cover", "publisher")),
+    ("trophy", ("record", "oscar", "won", "number one", "biggest", "first ever", "history")),
+    ("contract", ("rights", "deal", "contract", "studio", "sold", "trademark", "secure")),
+    ("clapper", ("filming", "filmed", "shoot", "cast", "director", "role", "actor", "played", "scene")),
+    ("film", ("film", "movie", "cinema", "premiere", "saga", "screen")),
+]
+
+
+def pick_prop(shot):
+    if shot["kind"] == "counter" and shot.get("prefix") == "$":
+        return "money"
+    text = " ".join(shot["lines"]).lower()
+    for name, words in PROP_WORDS:
+        if any(w in text for w in words):
+            return name
+    return None
+
+
 class Reel:
     """Full-frame cartoon layout: header + multi-track timeline, headline, scene with big heroes, captions."""
 
@@ -389,8 +409,9 @@ class Reel:
             s["end"] = self.shots[i + 1]["start"] if i + 1 < len(self.shots) else total
         self.eras = [str(e) for e in data.get("eras", [])]
         self.tracks = data.get("tracks") or ["THE COMICS", "THE MOVIES", "THE RECORDS"]
-        self.chibis = [chibi.hero(i) for i in range(len(chibi.HEROES))]
-        self.heads = [scene.head(c, 58) for c in self.chibis]
+        self.chibis = [chibi.cast_member(i) for i in range(len(chibi.CAST))]
+        self.heads = [scene.head(c, 58, (110, 70, 330, 290)) for c in self.chibis]
+        self.props = {}
         self.bg = {}
         for i, s in enumerate(self.shots):
             variant = "burst" if s["kind"] == "title" and s.get("stamp") is None and i % 4 == 2 else "city"
@@ -448,7 +469,13 @@ class Reel:
         who = s.get("heroes") or ("team" if k == "title" else None)
         if k in ("list", "bars"):
             who = None
-        s["cast"] = [(i + j) % len(self.chibis) for j in range(3 if who == "team" else 1)] if who else []
+        heroes = len(self.chibis) - 1  # the last cast member, NOX, is the villain
+        s["cast"] = [(i + j) % heroes for j in range(3 if who == "team" else 1)] if who else []
+        if s.get("stamp") and s["cast"]:
+            s["cast"][len(s["cast"]) // 2] = heroes
+        s["prop"] = pick_prop(s) if who == "solo" else None
+        if s["prop"] and s["prop"] not in self.props:
+            self.props[s["prop"]] = chibi.prop(s["prop"])
         if k == "title":
             s["states_t"] = []
             for j, st in enumerate(s["states"]):
@@ -528,9 +555,10 @@ class Reel:
         if not ids:
             return
         if len(ids) == 1:
-            spots = [(W / 2, 1.45 if s["kind"] != "counter" else 1.15)]
+            x0 = W / 2 - 130 if s.get("prop") else W / 2
+            spots = [(x0, 1.2 if s["kind"] != "counter" else 0.95)]
         else:
-            spots = [(250, 1.15), (W / 2, 1.35), (830, 1.15)]
+            spots = [(250, 0.95), (W / 2, 1.12), (830, 0.95)]
         order = [0, 2, 1] if len(ids) == 3 else [0]
         for j in order:
             cid, (x, sc) = ids[j], spots[j]
@@ -544,6 +572,12 @@ class Reel:
             if p > 0.5:
                 over(f, self.shadow, x + slide, bottom + 4, sc, 0.45 * p)
             over(f, sprite, x + slide, y, sc, min(1, p * 1.5))
+        if s.get("prop"):
+            p = ease((lt - 0.25) / 0.4)
+            if p > 0:
+                bob = 14 * math.sin(t * 2.4)
+                spin = 1 + 0.06 * math.sin(t * 3)
+                over(f, self.props[s["prop"]], W / 2 + 250, 1130 + bob + 200 * (1 - p), 1.15 * spin, p)
 
     def draw_shot(self, f, s, t):
         L, lt, k = s["L"], t - s["start"], s["kind"]
