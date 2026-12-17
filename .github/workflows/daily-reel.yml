@@ -1,10 +1,9 @@
 name: Daily Reel
 
-# Every day at 18:17 IST (12:47 UTC), so the Reel is live around 18:30 IST.
-# Runs for 30 days: 17 Dec 2026 to 15 Jan 2027 (see the date check below). Day 0 (16 Dec) was posted by hand.
+# Started each evening by Claude's daily scheduled task (17 Dec 2026 to 15 Jan 2027),
+# which then posts the new Reel to Instagram. GitHub's own timer was dropped because it ran
+# up to two hours late. Day 0 (16 Dec) was posted by hand.
 on:
-  schedule:
-    - cron: "47 12 * * *"
   workflow_dispatch: {}
 
 permissions:
