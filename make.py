@@ -458,7 +458,7 @@ class Reel:
                 if j:
                     self.hits.append((t0, 1.0))
         elif k == "counter":
-            s["count_t"] = self.at(s, s.get("at"), 0.1)
+            s["count_t"] = min(self.at(s, s.get("at"), 0.1), s["start"] + 0.3)
             self.hits.append((s["count_t"] + 1.3, 0.8))
         elif k == "list":
             L["header"] = self.headline(s["header"], 84)
