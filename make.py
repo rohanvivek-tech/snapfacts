@@ -12,6 +12,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 import chibi
+import scene
 
 ROOT = Path(__file__).resolve().parent
 FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()
@@ -363,6 +364,8 @@ def rays_layer():
 
 
 class Reel:
+    """Full-frame cartoon layout: header + multi-track timeline, headline, scene with big heroes, captions."""
+
     def __init__(self, data, lines, total):
         self.total, self.lines = total, lines
         self.shots, k = [], 0
@@ -374,26 +377,31 @@ class Reel:
             s["start"] = 0.0 if i == 0 else s["my"][0]["start"] - 0.15
         for i, s in enumerate(self.shots):
             s["end"] = self.shots[i + 1]["start"] if i + 1 < len(self.shots) else total
-        self.bgs = {g: chibi.scenery(g) for g in range(len(chibi.PALETTES))}
-        rnd = np.random.default_rng(3)
-        self.grain = [rnd.integers(0, 6, (H, W, 1), dtype=np.uint8).repeat(3, 2) for _ in range(6)]
-        self.embers = [(rnd.uniform(0, W), rnd.uniform(0, H), rnd.uniform(30, 140), rnd.uniform(1.5, 4.5),
-                        rnd.uniform(0, 6.28)) for _ in range(70)]
-        b = Image.new("RGBA", (420, 110), MRED + (255,))
-        ImageDraw.Draw(b).text((210, 58), "SNAP FACTS", font=font("Anton-Regular.ttf", 84), anchor="mm", fill=WHITE)
-        self.brand = np.array(b)
-        self.brand_sub = text_layer("unofficial fan page", 28, fill=(180, 176, 200), name="Poppins-Bold.ttf",
-                                    stroke=0, lh=1.2)
+        self.eras = [str(e) for e in data.get("eras", [])]
+        self.tracks = data.get("tracks") or ["THE COMICS", "THE MOVIES", "THE RECORDS"]
         self.chibis = [chibi.hero(i) for i in range(len(chibi.HEROES))]
-        self.big = cv2.resize(self.chibis[0], None, fx=1.5, fy=1.5, interpolation=cv2.INTER_AREA)
-        self.clouds = [(rnd.uniform(0, W), rnd.uniform(380, 900), rnd.uniform(15, 40), rnd.uniform(0.7, 1.3))
-                       for _ in range(5)]
-        self.eras = [str(e) for e in data.get("eras", [])][:7]
-        self.badge = pill("@marvel_verse_shots · FAN-MADE", bg=(20, 16, 30), size=30)
-        self.era_labels = [text_layer(e, 30, name="Poppins-Bold.ttf", stroke=4, lh=1.2) for e in self.eras]
+        self.heads = [scene.head(c, 58) for c in self.chibis]
+        self.bg = {}
+        for i, s in enumerate(self.shots):
+            variant = "burst" if s["kind"] == "title" and s.get("stamp") is None and i % 4 == 2 else "city"
+            key = (s.get("glow", i) + i, variant)
+            if key not in self.bg:
+                self.bg[key] = scene.backdrop(key[0], variant, seed=i * 7 + 3)
+            s["bgkey"] = key
+            s["accent"] = scene.PALETTES[key[0] % len(scene.PALETTES)]["accent"]
+        rnd = np.random.default_rng(5)
+        self.dots = [(rnd.uniform(0, W), rnd.uniform(600, 1800), rnd.uniform(8, 30), rnd.uniform(2, 5))
+                     for _ in range(40)]
+        self.handle = text_layer("@marvel_verse_shots", 34, name="Poppins-Bold.ttf", stroke=0, lh=1.3, maxw=700)
+        self.fanmade = pill("FAN-MADE · UNOFFICIAL", bg=(40, 34, 52), fg=(230, 226, 240), size=24)
+        self.track_labels = [text_layer(t, 34, fill=c, name="ArchivoBlack-Regular.ttf", stroke=5, lh=1.2, maxw=600)
+                             for t, c in zip(self.tracks, ((255, 200, 70), (110, 170, 255), (255, 90, 110)))]
+        sh = Image.new("RGBA", (300, 70))
+        ImageDraw.Draw(sh).ellipse((20, 15, 280, 55), fill=(0, 0, 0, 255))
+        self.shadow = np.array(sh.filter(ImageFilter.GaussianBlur(10)))
         self.cache, self.hits = {}, []
-        for s in self.shots:
-            self.prepare(s)
+        for i, s in enumerate(self.shots):
+            self.prepare(i, s)
 
     def at(self, shot, key, lead=0.0):
         if not key:
@@ -404,197 +412,237 @@ class Reel:
                     return max(shot["start"], a - lead)
         return shot["start"]
 
-    def prepare(self, s):
-        k = s["kind"]
-        s["L"] = {}
-        if s.get("tag"):
-            s["L"]["tag"] = pill(s["tag"])
-        if s.get("year"):
-            s["L"]["year"] = text_layer(s["year"], 520, fill=GOLD, stroke=4, outline_only=True, maxw=1000)
-        if s.get("stamp"):
-            s["L"]["stamp"] = stamp_layer(s["stamp"]["text"])
-            s["stamp_t"] = self.at(s, s["stamp"]["at"])
-            self.hits.append((s["stamp_t"], 1.4))
+    def headline(self, text, size=100):
+        return text_layer(" ".join(text.split("\\n")) if "\\n" in text else text.replace("\n", " "), size,
+                          name="ArchivoBlack-Regular.ttf", stroke=10, maxw=980, lh=1.12)
+
+    def prepare(self, i, s):
+        k, L = s["kind"], {}
+        s["L"] = L
+        year = self.eras[s["era"]] if self.eras and isinstance(s.get("era"), int) and s["era"] < len(self.eras) else ""
+        tag = s.get("tag", "")
+        label = tag if (not year or tag == year or not tag) else f"{year} · {tag}"
+        label = label or year
+        if label:
+            L["era"] = self.era_pill(label.upper(), s["accent"])
         if isinstance(s.get("sub"), str):
             s["sub"] = {"text": s["sub"]}
         if s.get("sub"):
-            s["L"]["sub"] = text_layer(s["sub"]["text"], 50, fill=GOLD, name="Poppins-Bold.ttf", stroke=4, lh=1.3)
+            L["sub"] = text_layer(s["sub"]["text"], 46, fill=GOLD, name="Poppins-Bold.ttf", stroke=6, lh=1.3)
             s["sub_t"] = self.at(s, s["sub"].get("at")) + (0.5 if not s["sub"].get("at") else 0)
+        if s.get("stamp"):
+            L["stamp"] = stamp_layer(s["stamp"]["text"])
+            s["stamp_t"] = self.at(s, s["stamp"]["at"])
+            self.hits.append((s["stamp_t"], 1.4))
+        # cast for this shot
+        who = s.get("heroes") or ("team" if k == "title" else None)
+        if k in ("list", "bars"):
+            who = None
+        s["cast"] = [(i + j) % len(self.chibis) for j in range(3 if who == "team" else 1)] if who else []
         if k == "title":
             s["states_t"] = []
-            for i, st in enumerate(s["states"]):
+            for j, st in enumerate(s["states"]):
                 t0 = self.at(s, st.get("at"), 0.1)
                 s["states_t"].append(t0)
-                s["L"][f"state{i}"] = text_layer(st["text"], 180, last=GOLD, glow=(255, 150, 40) if i else None)
-                if i:
+                L[f"state{j}"] = self.headline(st["text"])
+                if j:
                     self.hits.append((t0, 1.0))
         elif k == "counter":
             s["count_t"] = self.at(s, s.get("at"), 0.1)
             self.hits.append((s["count_t"] + 1.3, 0.8))
         elif k == "list":
-            s["L"]["header"] = text_layer(s["header"], 110, fill=WHITE, last=GOLD)
+            L["header"] = self.headline(s["header"], 84)
             s["items_t"] = [self.at(s, it["at"], 0.15) for it in s["items"]]
-            for i, it in enumerate(s["items"]):
-                s["L"][f"item{i}"] = card(it["name"], it["sub"])
+            for j, it in enumerate(s["items"]):
+                L[f"item{j}"] = card(it["name"], it["sub"])
         elif k == "bars":
-            s["L"]["header"] = text_layer(s["header"], 110, fill=WHITE, last=GOLD)
+            L["header"] = self.headline(s["header"], 84)
             s["items_t"] = [self.at(s, it["at"], 0.15) for it in s["items"]]
-            for i, it in enumerate(s["items"]):
-                s["L"][f"label{i}"] = text_layer(it["label"], 46, name="Poppins-Bold.ttf", stroke=4, lh=1.3)
-                s["L"][f"value{i}"] = text_layer(it["display"], 110, fill=GOLD, glow=(255, 150, 40))
+            for j, it in enumerate(s["items"]):
+                L[f"label{j}"] = text_layer(it["label"], 46, name="Poppins-Bold.ttf", stroke=5, lh=1.3)
+                L[f"value{j}"] = text_layer(it["display"], 110, fill=GOLD, glow=(255, 150, 40))
+
+    def era_pill(self, text, accent):
+        f = font("ArchivoBlack-Regular.ttf", 38)
+        tw = PROBE.textlength(text, font=f)
+        img = Image.new("RGBA", (int(tw + 90), 78))
+        d = ImageDraw.Draw(img)
+        d.rounded_rectangle((3, 3, img.width - 4, 74), 37, fill=(16, 12, 26, 235), outline=accent, width=5)
+        d.text((img.width / 2, 40), text, font=f, anchor="mm", fill=(255, 230, 150))
+        return np.array(img)
 
     def num_layer(self, text):
         if text not in self.cache:
-            self.cache[text] = text_layer(text, 230, fill=GOLD, glow=(255, 140, 30), maxw=980)
+            self.cache[text] = text_layer(text, 170, fill=GOLD, glow=(255, 140, 30), maxw=1000)
         return self.cache[text]
 
-    # ---- shot drawing ----
-    def hero_motion(self, t, t0):
-        dt = t - t0
-        p = ease(dt / 0.3)
-        scale = 1 + 0.45 * (1 - p) + 0.012 * max(0, dt)
-        shake = 22 * max(0, 1 - dt / 0.35)
-        rnd = random.Random(int(t * 1000))
-        dx = rnd.uniform(-shake, shake) + 6 * math.sin(t * 1.3)
-        dy = rnd.uniform(-shake, shake) + 5 * math.sin(t * 0.9)
-        return scale, dx, dy, min(1, dt / 0.1)
+    def header(self, f, s, t):
+        over(f, self.handle, 40 + self.handle.shape[1] / 2 - 70, 92)
+        left = max(0, self.total - t)
+        key = ("clock", int(left))
+        if key not in self.cache:
+            self.cache[key] = text_layer(f"{int(left) // 60}:{int(left) % 60:02d}", 34, name="Poppins-Bold.ttf",
+                                         stroke=0, lh=1.3)
+        clock = self.cache[key]
+        over(f, clock, W - 40 - clock.shape[1] / 2 + 70, 92)
+        over(f, self.fanmade, 40 + self.fanmade.shape[1] / 2, 148)
+        if "era" in s["L"]:
+            lt = t - s["start"]
+            over(f, s["L"]["era"], W / 2, 232 - 20 * (1 - ease(lt / 0.3)), 1, min(1, lt / 0.2))
+        # three tracks merging into one node
+        ys, node = (310, 368, 426), (986, 368)
+        cols = ((255, 200, 70), (90, 160, 255), (255, 80, 100))
+        x_end = 820
+        for y, c in zip(ys, cols):
+            cv2.line(f, (36, y), (x_end, y), (14, 10, 22), 14, cv2.LINE_AA)
+            cv2.line(f, (36, y), (x_end, y), c, 6, cv2.LINE_AA)
+            pts = np.array([(x_end + (node[0] - x_end) * u, y + (node[1] - y) * (u * u * (3 - 2 * u)))
+                            for u in np.linspace(0, 1, 20)], np.int32)
+            cv2.polylines(f, [pts], False, c, 6, cv2.LINE_AA)
+        for lab, y in zip(self.track_labels, ys):
+            over(f, lab, x_end - lab.shape[1] / 2 + 50, y - 2)
+        pulse = int(16 + 3 * math.sin(t * 5))
+        cv2.circle(f, node, pulse + 6, (14, 10, 22), -1, cv2.LINE_AA)
+        cv2.circle(f, node, pulse, (60, 230, 110), 5, cv2.LINE_AA)
+        # progress along the main track, with hero avatars riding it
+        x = 60 + (x_end - 260 - 60) * min(1, t / self.total)
+        cv2.line(f, (36, ys[1]), (int(x), ys[1]), (210, 235, 255), 10, cv2.LINE_AA)
+        for yy in range(286, 452, 14):
+            cv2.line(f, (int(x) + 40, yy), (int(x) + 40, yy + 7), (220, 220, 235), 2)
+        n = 2 + min(3, int(3 * t / self.total))
+        for j in range(n):
+            over(f, self.heads[j % len(self.heads)], x - j * 44 + 10, ys[1])
+
+    def cast(self, f, s, t, lt, bottom=1430):
+        ids = s["cast"]
+        if not ids:
+            return
+        if len(ids) == 1:
+            spots = [(W / 2, 1.45 if s["kind"] != "counter" else 1.15)]
+        else:
+            spots = [(250, 1.15), (W / 2, 1.35), (830, 1.15)]
+        order = [0, 2, 1] if len(ids) == 3 else [0]
+        for j in order:
+            cid, (x, sc) = ids[j], spots[j]
+            p = ease((lt - 0.08 * j) / 0.45)
+            bob = 10 * abs(math.sin(t * 3.1 + j * 1.7))
+            sprite = self.chibis[cid]
+            h = sprite.shape[0] * sc
+            slide = (1 - p) * (380 if x < W / 2 else -380 if x > W / 2 else 0)
+            y = bottom - h / 2 - bob + (1 - p) * (260 if x == W / 2 else 0)
+            # shadow
+            if p > 0.5:
+                over(f, self.shadow, x + slide, bottom + 4, sc, 0.45 * p)
+            over(f, sprite, x + slide, y, sc, min(1, p * 1.5))
 
     def draw_shot(self, f, s, t):
-        L, lt = s["L"], t - s["start"]
-        who = s.get("heroes")
-        if who:
-            p = ease(lt / 0.6)
-            if who == "team":
-                for k, (x, sc) in enumerate(zip((150, 335, 540, 745, 930), (0.8, 0.9, 1.05, 0.9, 0.8))):
-                    bob = 12 * abs(math.sin(t * 3.2 + k * 1.3))
-                    over(f, self.chibis[k], x, 1610 - bob + 500 * (1 - ease((lt - 0.08 * k) / 0.5)), sc)
-            else:
-                bob = 14 * abs(math.sin(t * 3))
-                over(f, self.big, W / 2, 1560 - bob + 600 * (1 - p), 1)
-
-        if "tag" in L:
-            p = ease(lt / 0.35)
-            over(f, L["tag"], W / 2, 430 - 40 * (1 - p), 1, p)
-        k = s["kind"]
+        L, lt, k = s["L"], t - s["start"], s["kind"]
+        self.cast(f, s, t, lt)
         if k == "title":
             idx = max(i for i, t0 in enumerate(s["states_t"]) if t0 <= t or i == 0)
             t0 = max(s["start"], s["states_t"][idx]) if idx else s["start"]
-            sc, dx, dy, a = self.hero_motion(t, t0)
+            dt = t - t0
+            p = ease(dt / 0.28)
+            shake = 16 * max(0, 1 - dt / 0.3)
+            rnd = random.Random(int(t * 1000))
             layer = L[f"state{idx}"]
-            over(f, layer, W / 2 + dx, HERO_Y + dy, sc, a)
-            bottom = HERO_Y + layer.shape[0] / 2 - 40
+            over(f, layer, W / 2 + rnd.uniform(-shake, shake), 690 + rnd.uniform(-shake, shake),
+                 1 + 0.4 * (1 - p), min(1, dt / 0.1))
+            sub_y = 690 + layer.shape[0] / 2 - 40
         elif k == "counter":
             p = ease((t - s["count_t"]) / 1.3)
             text = f'{s.get("prefix", "")}{s["value"] * p:,.0f}{s.get("suffix", "")}'
-            layer = self.num_layer(text)
             done = t - s["count_t"] - 1.3
             pop = 1 + 0.12 * max(0, 1 - done / 0.25) if done > 0 else 1
-            sc, dx, dy, a = self.hero_motion(t, s["start"])
-            over(f, layer, W / 2 + dx, HERO_Y + dy, sc * pop, a)
-            bottom = HERO_Y + layer.shape[0] / 2 - 5
+            layer = self.num_layer(text)
+            over(f, layer, W / 2, 700, pop * (1 + 0.3 * (1 - ease(lt / 0.25))), min(1, lt / 0.1))
+            sub_y = 700 + layer.shape[0] / 2 - 30
         elif k == "list":
-            sc, dx, dy, a = self.hero_motion(t, s["start"])
-            over(f, L["header"], W / 2 + dx, 530 + dy, sc, a)
-            for i, t0 in enumerate(s["items_t"]):
-                p = ease((t - t0) / 0.35)
+            over(f, L["header"], W / 2, 690, 1 + 0.3 * (1 - ease(lt / 0.25)), min(1, lt / 0.1))
+            for j, t0 in enumerate(s["items_t"]):
                 if t >= t0:
-                    over(f, L[f"item{i}"], W / 2 + 700 * (1 - p), 760 + 185 * i, 1, p)
-            bottom = None
-        elif k == "bars":
-            sc, dx, dy, a = self.hero_motion(t, s["start"])
-            over(f, L["header"], W / 2 + dx, 530 + dy, sc, a)
+                    p = ease((t - t0) / 0.35)
+                    over(f, L[f"item{j}"], W / 2 + 700 * (1 - p), 880 + 190 * j, 1, p)
+            sub_y = None
+        else:  # bars
+            over(f, L["header"], W / 2, 690, 1 + 0.3 * (1 - ease(lt / 0.25)), min(1, lt / 0.1))
             top = max(it["value"] for it in s["items"])
-            for i, (it, t0) in enumerate(zip(s["items"], s["items_t"])):
+            for j, (it, t0) in enumerate(zip(s["items"], s["items_t"])):
                 if t < t0:
                     continue
-                y = 720 + 280 * i
+                y = 860 + 260 * j
                 p = ease((t - t0) / 0.9)
-                over(f, L[f"label{i}"], W / 2, y, 1, min(1, (t - t0) / 0.2))
+                over(f, L[f"label{j}"], W / 2, y, 1, min(1, (t - t0) / 0.2))
                 x1 = 90 + int(900 * it["value"] / top * p)
                 cv2.rectangle(f, (90, y + 50), (max(91, x1), y + 150), GOLD, -1, cv2.LINE_AA)
                 cv2.rectangle(f, (90, y + 50), (max(91, x1), y + 70), (255, 236, 160), -1, cv2.LINE_AA)
                 if p > 0.6:
-                    val = L[f"value{i}"]
+                    val = L[f"value{j}"]
                     vw = val.shape[1] - 120
                     cx = x1 - vw / 2 if x1 - vw > 120 else x1 + vw / 2 + 20
                     over(f, val, min(W - vw / 2 - 20, cx), y + 100, 1, (p - 0.6) / 0.4)
-            bottom = None
-        if "sub" in L and t >= s["sub_t"] and bottom:
+            sub_y = None
+        if "sub" in L and sub_y and t >= s["sub_t"]:
             p = ease((t - s["sub_t"]) / 0.4)
-            over(f, L["sub"], W / 2, bottom + 40 * (1 - p), 1, p)
+            over(f, L["sub"], W / 2, sub_y + 30 * (1 - p), 1, p)
         if "stamp" in L and t >= s["stamp_t"]:
             dt = t - s["stamp_t"]
             p = ease(dt / 0.18)
-            y = HERO_Y if k != "list" else 1000
-            over(f, L["stamp"], W / 2, y + 30, 2.2 - 1.2 * p, min(1, dt / 0.08))
+            over(f, L["stamp"], W / 2, 1000 if k != "list" else 1050, 2.2 - 1.2 * p, min(1, dt / 0.08))
 
-    def tracker(self, f, s, t):
-        over(f, self.badge, W / 2, 95)
-        if len(self.eras) < 2:
-            return
-        x0, x1, y = 110, 970, 300
-        xs = [x0 + (x1 - x0) * k / (len(self.eras) - 1) for k in range(len(self.eras))]
-        i = self.shots.index(s)
-        prev = self.shots[i - 1].get("era", 0) if i else 0
-        cur = prev + (s.get("era", 0) - prev) * ease((t - s["start"]) / 0.6)
-        pos = x0 + (x1 - x0) * cur / (len(self.eras) - 1)
-        cv2.line(f, (x0, y), (x1, y), (30, 22, 40), 16, cv2.LINE_AA)
-        cv2.line(f, (x0, y), (x1, y), (255, 255, 255), 8, cv2.LINE_AA)
-        cv2.line(f, (x0, y), (int(pos), y), MRED, 8, cv2.LINE_AA)
-        for k, x in enumerate(xs):
-            cv2.circle(f, (int(x), y), 13, (30, 22, 40), -1, cv2.LINE_AA)
-            cv2.circle(f, (int(x), y), 9, MRED if x <= pos + 1 else (255, 255, 255), -1, cv2.LINE_AA)
-            over(f, self.era_labels[k], x, y + 42)
-        r = int(20 + 4 * math.sin(t * 6))
-        cv2.circle(f, (int(pos), y), r + 5, (30, 22, 40), -1, cv2.LINE_AA)
-        cv2.circle(f, (int(pos), y), r, (255, 206, 40), -1, cv2.LINE_AA)
-
-    def captions(self, f, t):
+    def captions(self, f, s, t):
         line = next((l for l in self.lines if l["start"] - 0.05 <= t <= l["end"] + 0.3), None)
         if not line:
             return
         words = line["words"]
         cur = max([i for i, w in enumerate(words) if w[1] <= t] or [0])
-        g = cur // 3 * 3
+        g = cur // 6 * 6
         key = ("cap", id(line), cur)
         if key not in self.cache:
-            group = words[g:g + 3]
-            size = 76
-            text = " ".join(w[0] for w in group)
-            while PROBE.textlength(text, font=font("Poppins-Bold.ttf", size)) > 960 and size > 40:
-                size -= 4
-            fnt = font("Poppins-Bold.ttf", size)
-            img = Image.new("RGBA", (W, 200))
+            group = [w[0] for w in words[g:g + 6]]
+            fnt = font("Poppins-Bold.ttf", 66)
+            rows, row = [], []
+            for w in group:
+                trial = " ".join(row + [w])
+                if row and PROBE.textlength(trial, font=fnt) > 900:
+                    rows.append(row)
+                    row = [w]
+                else:
+                    row.append(w)
+            rows.append(row)
+            img = Image.new("RGBA", (W, 100 * len(rows) + 40))
             d = ImageDraw.Draw(img)
-            x = (W - PROBE.textlength(text, font=fnt)) / 2
-            for i, (w, *_) in enumerate(group):
-                active = i == cur - g
-                d.text((x, 100), w, font=fnt, anchor="lm", fill=(255, 206, 40) if active else WHITE,
-                       stroke_width=9, stroke_fill=(0, 0, 0))
-                x += PROBE.textlength(w + " ", font=fnt)
+            idx = 0
+            for r, ws in enumerate(rows):
+                x = (W - PROBE.textlength(" ".join(ws), font=fnt)) / 2
+                for w in ws:
+                    active = g + idx == cur
+                    d.text((x, 70 + 92 * r), w, font=fnt, anchor="lm", fill=GOLD if active else WHITE,
+                           stroke_width=10, stroke_fill=(10, 8, 16))
+                    x += PROBE.textlength(w + " ", font=fnt)
+                    idx += 1
             self.cache[key] = np.array(img)
-        start = words[g][1]
-        pop = 0.9 + 0.1 * ease((t - start) / 0.12)
-        over(f, self.cache[key], W / 2, CAPTION_Y, pop)
+        layer = self.cache[key]
+        y = 1330 if s["kind"] not in ("list", "bars") else 1520
+        pop = 0.92 + 0.08 * ease((t - words[g][1]) / 0.12)
+        over(f, layer, W / 2, y, pop)
 
     def frame(self, n):
         t = n / FPS
         i = max(k for k, s in enumerate(self.shots) if s["start"] <= t or k == 0)
         s = self.shots[i]
-        f = self.bgs[s.get("glow", 0) % len(GLOWS)].copy()
-        for x, y, speed, sc in self.clouds:
-            xx = int((x + speed * t) % (W + 300) - 150)
-            for dx, dy, r in ((0, 0, 50), (45, -20, 60), (95, 0, 48)):
-                cv2.circle(f, (xx + int(dx * sc), int(y + dy * sc)), int(r * sc), (255, 255, 255), -1, cv2.LINE_AA)
+        f = self.bg[s["bgkey"]].copy()
+        for x, y, speed, r in self.dots:
+            yy = (y - speed * t) % 1300 + 560
+            cv2.circle(f, (int(x), int(yy)), int(r), (255, 255, 255), -1, cv2.LINE_AA)
         self.draw_shot(f, s, t)
-        self.tracker(f, s, t)
-        cv2.rectangle(f, (0, 0), (int(W * t / self.total), 12), GOLD, -1)
-        self.captions(f, t)
-        g = n // 3
-
+        self.header(f, s, t)
+        self.captions(f, s, t)
+        cv2.rectangle(f, (0, 0), (int(W * t / self.total), 8), GOLD, -1)
         lt = t - s["start"]
         if i and lt < 0.1:
-            f = cv2.addWeighted(f, 1 - 0.3 * (1 - lt / 0.1), np.full_like(f, 255), 0.3 * (1 - lt / 0.1), 0)
+            a = 0.3 * (1 - lt / 0.1)
+            f = cv2.addWeighted(f, 1 - a, np.full_like(f, 255), a, 0)
         return f
 
 
