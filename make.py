@@ -379,7 +379,7 @@ PROP_WORDS = [
     ("trophy", ("record", "oscar", "won", "number one", "biggest", "first ever", "history")),
     ("contract", ("rights", "deal", "contract", "studio", "sold", "trademark", "secure")),
     ("clapper", ("filming", "filmed", "shoot", "cast", "director", "role", "actor", "played", "scene")),
-    ("film", ("film", "movie", "cinema", "premiere", "saga", "screen")),
+    ("film", ("film", "movie", "cinema", "premiere", "saga", "screen", "credits", "box office")),
 ]
 
 
