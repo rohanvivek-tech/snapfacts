@@ -5,6 +5,8 @@ name: Daily Reel
 # up to two hours late. Day 0 (16 Dec) was posted by hand.
 on:
   workflow_dispatch: {}
+  push:
+    paths: ["requests/**"]   # pushing a file here starts a run
 
 permissions:
   contents: write
