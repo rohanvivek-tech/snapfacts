@@ -16,7 +16,7 @@ import chibi
 ROOT = Path(__file__).resolve().parent
 FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()
 W, H, FPS, SR = 1080, 1920, 30, 44100
-VOICE = "en-IN-PrabhatNeural"            # free fallback voice when voices/<topic>.mp3 is missing
+VOICE = "en-US-AndrewNeural"             # free voice: warm, laid-back US male, close to the ElevenLabs "Roger" voice
 GOLD, WHITE, RED, INK = (255, 206, 40), (255, 255, 255), (255, 40, 40), (10, 4, 6)
 GLOWS = [(226, 36, 36), (200, 20, 30), (240, 60, 40), (180, 16, 40)]
 MRED = (226, 36, 36)
@@ -147,7 +147,7 @@ def align(lines, audio):
 async def tts(text, path):
     import edge_tts
     words = []
-    com = edge_tts.Communicate(text, VOICE, rate="+8%", boundary="WordBoundary")
+    com = edge_tts.Communicate(text, VOICE, rate="+4%", boundary="WordBoundary")
     with open(path, "wb") as f:
         async for c in com.stream():
             if c["type"] == "audio":

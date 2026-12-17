@@ -41,7 +41,7 @@ Run it once by hand from the Actions tab (Daily Reel > Run workflow) to test.
 ## Pipeline
 
 1. **Script:** `claude -p` (with web search) writes scenes as JSON into `scripts/`. Check the facts before posting.
-2. **Voice:** `voices/<topic>.mp3` if present (for example from ElevenLabs), otherwise edge-tts, `en-IN-PrabhatNeural`.
+2. **Voice:** `voices/<topic>.mp3` if present (for example from ElevenLabs), otherwise edge-tts, `en-US-AndrewNeural`.
 3. **Music and sound effects:** synthesised in code, ducked under the voice, with whooshes and hits on cuts.
 4. **Visuals:** one style, all drawn in code: slam-in titles with camera shake, counters, stat cards, bar charts, stamps, light rays, embers, film grain, flash cuts. Each animation is timed to the word it matches in the voice.
 5. **Captions:** word-by-word highlight from the voice timings.
