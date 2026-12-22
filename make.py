@@ -739,13 +739,13 @@ def main():
         timeline = align(lines, voice)
     else:
         global VOICE
-        for name in (VOICE, VOICE, "en-US-BrianNeural", "en-US-ChristopherNeural"):
-            VOICE = name
+        for vname in (VOICE, VOICE, "en-US-BrianNeural", "en-US-ChristopherNeural"):
+            VOICE = vname
             try:
                 voice, timeline = free_voice(lines, args.mock_voice)
                 break
             except RuntimeError as e:
-                print(f"  {e}; trying the whole narration again with {name}")
+                print(f"  {e}; trying the whole narration again with {vname}")
                 import time
                 time.sleep(30)
         else:
