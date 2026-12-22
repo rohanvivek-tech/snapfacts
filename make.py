@@ -195,9 +195,9 @@ def free_voice(lines, mock):
                 except Exception as e:
                     print(f"  voice retry {attempt + 1}: {e}")
                 import time
-                time.sleep(5 * (attempt + 1))
+                time.sleep(8 * (attempt + 1))
             else:
-                sys.exit(f"voice service failed for: {line}")
+                raise RuntimeError(f"voice service failed for: {line}")
             audio = decode(path)
             a, b = max(0, words[0][1] - 0.03), words[-1][2] + 0.1
             samples = audio[int(a * SR):int(b * SR)]
@@ -738,7 +738,18 @@ def main():
         voice = decode(own)
         timeline = align(lines, voice)
     else:
-        voice, timeline = free_voice(lines, args.mock_voice)
+        global VOICE
+        for name in (VOICE, VOICE, "en-US-BrianNeural", "en-US-ChristopherNeural"):
+            VOICE = name
+            try:
+                voice, timeline = free_voice(lines, args.mock_voice)
+                break
+            except RuntimeError as e:
+                print(f"  {e}; trying the whole narration again with {name}")
+                import time
+                time.sleep(30)
+        else:
+            sys.exit("voice service unavailable")
     total = len(voice) / SR + 0.8
     reel = Reel(data, timeline, total)
     for d in ("build", "output"):
